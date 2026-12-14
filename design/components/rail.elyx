@@ -1,0 +1,164 @@
+use "assets/fonts/departure-mono-latin-400-normal.woff2"
+
+import "design/tokens/colors.elyx" as colorTokens
+import "design/tokens/lengths.elyx" as lengthTokens
+import "assets/svg/seals/theor.svg" as theorSeal
+import "assets/svg/seals/home.svg" as homeSeal
+import "assets/svg/seals/posthaste.svg" as posthasteSeal
+import "assets/svg/seals/schedule.svg" as scheduleSeal
+import "assets/svg/seals/special.svg" as specialSeal
+import "assets/svg/seals/call.svg" as callSeal
+import "assets/svg/seals/cue.svg" as cueSeal
+import "assets/svg/seals/graph.svg" as graphSeal
+import "assets/svg/seals/blank.svg" as blankSeal
+
+@variants(railDeep)
+export rail = frame {
+  doc: "Shared cross-project rail (.d-rail). Every theor.net site and utility app includes this anchor; unlit seals sit at 50% opacity while the active project is full opacity and ringed.",
+  left: 40px,
+  top: 40px,
+  width: 1040px,
+  layout: {
+    stack: {
+      justify-content: .space-between,
+      align-items: .center,
+      item-gap: 24px
+    }
+  },
+  fill: colorTokens.palette.paper,
+  border: {
+    color: colorTokens.palette.ink,
+    width: lengthTokens.borders.tactile,
+    sides: .top
+  },
+  padding: [16px, 32px],
+  children: [leftGroup, note],
+
+  leftGroup = frame {
+    layout: {stack: {align-items: .center, item-gap: 26px}},
+    children: [homeLink, family],
+
+    homeLink = frame {
+      layout: {stack: {align-items: .center, item-gap: 9px}},
+      children: [rootSeal, rootName],
+
+      rootSeal = asset {
+        width: 22px,
+        height: 22px,
+        contents: theorSeal
+      }
+
+      rootName = text {
+        fill: colorTokens.palette.ink,
+        contents: "THEOR.NET",
+        font-size: 12,
+        font-family: "Departure Mono"
+      }
+    }
+
+    family = frame {
+      layout: {stack: {align-items: .center, item-gap: 10px}},
+      children: [
+        sHome,
+        sPosthaste,
+        sSchedule,
+        sSpecial,
+        sCall,
+        sCue,
+        sGraph,
+        sBlank
+      ],
+
+      sHome = frame {
+        width: 26px,
+        height: 26px,
+        layout: {stack: {justify-content: .center, align-items: .center}},
+        border: {color: colorTokens.projects.home, width: 1.5px},
+        corner-radius: 13px,
+        children: sHomeIcon,
+
+        sHomeIcon = asset {
+          width: 20px,
+          height: 20px,
+          contents: homeSeal
+        }
+      }
+
+      sPosthaste = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: posthasteSeal
+      }
+
+      sSchedule = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: scheduleSeal
+      }
+
+      sSpecial = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: specialSeal
+      }
+
+      sCall = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: callSeal
+      }
+
+      sCue = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: cueSeal
+      }
+
+      sGraph = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: graphSeal
+      }
+
+      sBlank = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: blankSeal
+      }
+    }
+  }
+
+  note = text {
+    fill: colorTokens.palette.muted,
+    contents: "OVERGROWN SIGNAL · VI",
+    font-size: 11,
+    font-family: "Departure Mono"
+  }
+}
+
+export railDeep = frame : rail {
+  doc: "Dark forest-green variant (.rail-deep) for dark utility surfaces.",
+  left: 40px,
+  top: 140px,
+  border[0].color: colorTokens.palette.deep,
+  fill[0].color: colorTokens.palette.deep,
+
+  note {
+    fill[0].color: colorTokens.palette.deep-muted
+  }
+
+  leftGroup {
+    homeLink {
+      rootName {
+        fill[0].color: colorTokens.palette.paper
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@theornet/brand",
+  "version": "0.1.0",
+  "description": "theor.net visual identity ('Overgrown signal'): tokens, pinned 3x3 lattice marks & seals, Frames Lojban script, Elyx design system, and brand lab.",
+  "private": false,
+  "type": "module",
+  "exports": {
+    ".": "./brand/index.ts",
+    "./tokens": "./tokens/tokens.json",
+    "./tokens.css": "./tokens/tokens.css",
+    "./tailwind.css": "./tokens/tailwind.css",
+    "./marks": "./brand/marks.ts",
+    "./projects": "./brand/projects.ts",
+    "./script": "./brand/script.ts",
+    "./assets/*": "./assets/*"
+  },
+  "scripts": {
+    "build:brand": "bun run scripts/build-brand.ts",
+    "start": "bun run lab/src/server.ts",
+    "test": "bun test",
+    "lint": "biome check .",
+    "fmt": "biome format --write .",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check . && tsc --noEmit && bun test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "@fontsource/departure-mono": "^5.2.2",
+    "@fontsource/instrument-sans": "^5.3.1",
+    "@fontsource/literata": "^5.3.1",
+    "@fontsource/redaction": "^5.3.2",
+    "@fontsource/redaction-20": "^5.3.2",
+    "@fontsource/redaction-35": "^5.3.2",
+    "@fontsource/redaction-50": "^5.3.2",
+    "@fontsource/redaction-70": "^5.3.2",
+    "@types/bun": "^1.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

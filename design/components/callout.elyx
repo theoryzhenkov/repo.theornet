@@ -1,0 +1,49 @@
+use "assets/fonts/departure-mono-latin-400-normal.woff2"
+use "assets/fonts/instrument-sans-latin-400-normal.woff2"
+
+import "design/tokens/colors.elyx" as colorTokens
+
+export callout = frame {
+  doc: "Editorial callout box on warm paper-light with cobalt left bar.",
+  left: 40px,
+  top: 40px,
+  width: 520px,
+  layout: {stack: {direction: .column, item-gap: 6px}},
+  fill: colorTokens.palette.paper-light,
+  border: {color: colorTokens.palette.cobalt, width: 3px, sides: .left},
+  padding: [14px, 18px],
+  children: [kicker, body],
+
+  kicker = text {
+    fill: colorTokens.palette.cobalt,
+    contents: "NOTE",
+    font-size: 12,
+    font-family: "Departure Mono"
+  }
+
+  body = text {
+    width: 100%,
+    fill: colorTokens.palette.ink,
+    contents: "Imagery sits frameless on warm paper; interactive controls and callouts earn crisp edges.",
+    font-size: 16,
+    font-family: "Instrument Sans",
+    line-height: 1.5
+  }
+}
+
+export paperStrip = frame {
+  doc: "Paper backing strip behind display headlines so type stays legible over organic imagery.",
+  left: 40px,
+  top: 200px,
+  layout: {stack: {align-items: .center}},
+  fill: colorTokens.palette.paper,
+  padding: [4px, 12px],
+  children: heading,
+
+  heading = text {
+    fill: colorTokens.palette.ink,
+    contents: "OVERGROWN SIGNAL",
+    font-size: 36,
+    font-family: "Departure Mono"
+  }
+}

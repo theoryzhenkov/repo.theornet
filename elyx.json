@@ -1,0 +1,53 @@
+{
+  "baseAppearance": "light",
+  "defaults": {
+    "text": {
+      "font": {
+        "family": "Instrument Sans",
+        "style": "Regular"
+      },
+      "fontSize": 18,
+      "fontWeight": 400
+    }
+  },
+  "files": {
+    "include": ["design", "assets"]
+  },
+  "assets": {
+    "include": ["assets/svg"]
+  },
+  "fonts": {
+    "include": ["assets/fonts"]
+  },
+  "exports": {
+    "./tokens/colors.elyx": "./design/tokens/colors.elyx",
+    "./tokens/lengths.elyx": "./design/tokens/lengths.elyx",
+    "./components/key.elyx": "./design/components/key.elyx",
+    "./components/tag.elyx": "./design/components/tag.elyx",
+    "./components/callout.elyx": "./design/components/callout.elyx",
+    "./components/head.elyx": "./design/components/head.elyx",
+    "./components/rail.elyx": "./design/components/rail.elyx",
+    "./components/window.elyx": "./design/components/window.elyx",
+    "./seals/theor.svg": "./assets/svg/seals/theor.svg",
+    "./seals/theor-ink.svg": "./assets/svg/seals/theor-ink.svg",
+    "./seals/theor-paper.svg": "./assets/svg/seals/theor-paper.svg",
+    "./seals/theor-lime.svg": "./assets/svg/seals/theor-lime.svg",
+    "./seals/home.svg": "./assets/svg/seals/home.svg",
+    "./seals/posthaste.svg": "./assets/svg/seals/posthaste.svg",
+    "./seals/schedule.svg": "./assets/svg/seals/schedule.svg",
+    "./seals/special.svg": "./assets/svg/seals/special.svg",
+    "./seals/call.svg": "./assets/svg/seals/call.svg",
+    "./seals/cue.svg": "./assets/svg/seals/cue.svg",
+    "./seals/graph.svg": "./assets/svg/seals/graph.svg",
+    "./seals/blank.svg": "./assets/svg/seals/blank.svg",
+    "./marks/theor.svg": "./assets/svg/marks/theor.svg",
+    "./marks/home.svg": "./assets/svg/marks/home.svg",
+    "./marks/posthaste.svg": "./assets/svg/marks/posthaste.svg",
+    "./marks/schedule.svg": "./assets/svg/marks/schedule.svg",
+    "./marks/special.svg": "./assets/svg/marks/special.svg",
+    "./marks/call.svg": "./assets/svg/marks/call.svg",
+    "./marks/cue.svg": "./assets/svg/marks/cue.svg",
+    "./marks/graph.svg": "./assets/svg/marks/graph.svg",
+    "./marks/blank.svg": "./assets/svg/marks/blank.svg"
+  }
+}

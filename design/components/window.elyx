@@ -1,0 +1,117 @@
+use "assets/fonts/departure-mono-latin-400-normal.woff2"
+use "assets/fonts/instrument-sans-latin-400-normal.woff2"
+
+import "design/tokens/colors.elyx" as colorTokens
+import "design/tokens/lengths.elyx" as lengthTokens
+import "design/components/key.elyx" as keys
+import "design/components/tag.elyx" as tags
+import "assets/svg/seals/schedule.svg" as scheduleSeal
+
+export productWindow = frame {
+  doc: "Utility app chrome template: quiet warm paper canvas, 2px ink frame, top title bar with project seal, and tactile controls.",
+  left: 40px,
+  top: 40px,
+  width: 680px,
+  layout: {stack: {direction: .column}},
+  fill: colorTokens.palette.paper-light,
+  border: {color: colorTokens.palette.ink, width: lengthTokens.borders.tactile},
+  shadow: {
+    drop-shadow: {
+      color: colorTokens.palette.ink,
+      offset: point(4px, 4px),
+      blur-radius: 0px,
+      spread: 0px
+    }
+  },
+  children: [chromeBar, body],
+
+  chromeBar = frame {
+    width: 100%,
+    layout: {
+      stack: {
+        justify-content: .space-between,
+        align-items: .center,
+        item-gap: 12px
+      }
+    },
+    fill: colorTokens.palette.paper,
+    border: {
+      color: colorTokens.palette.ink,
+      width: lengthTokens.borders.tactile,
+      sides: .bottom
+    },
+    padding: [10px, 16px],
+    children: [titleGroup, hostLabel],
+
+    titleGroup = frame {
+      layout: {stack: {align-items: .center, item-gap: 9px}},
+      children: [appSeal, appName],
+
+      appSeal = asset {
+        width: 20px,
+        height: 20px,
+        contents: scheduleSeal
+      }
+
+      appName = text {
+        fill: colorTokens.palette.ink,
+        contents: "SCHEDULE",
+        font-size: 13,
+        font-family: "Departure Mono"
+      }
+    }
+
+    hostLabel = text {
+      fill: colorTokens.palette.muted,
+      contents: "SCHEDULE.THEOR.NET",
+      font-size: 11,
+      font-family: "Departure Mono"
+    }
+  }
+
+  body = frame {
+    width: 100%,
+    layout: {stack: {direction: .column, item-gap: 16px}},
+    padding: 24px,
+    children: [heading, copy, actionRow],
+
+    heading = text {
+      fill: colorTokens.palette.ink,
+      contents: "BOOK A TIME TO TALK",
+      font-size: 20,
+      font-family: "Departure Mono"
+    }
+
+    copy = text {
+      width: 100%,
+      fill: colorTokens.palette.muted,
+      contents: "Utility apps stay quiet on warm paper, reserving the project color and lime pressable keys for clear hierarchy and actions.",
+      font-size: 16,
+      font-family: "Instrument Sans",
+      line-height: 1.5
+    }
+
+    actionRow = frame {
+      layout: {stack: {align-items: .center, item-gap: 12px}},
+      children: [primaryBtn, quietBtn, statusTag],
+
+      primaryBtn = frame : keys.key {
+        label {
+          contents: "CONFIRM SLOT"
+        }
+      }
+
+      quietBtn = frame : keys.keyQuiet {
+        label {
+          contents: "CANCEL"
+        }
+      }
+
+      statusTag = frame : tags.tag {
+        label {
+          contents: "30 MIN · UTC+4"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# direnv / nix
+.direnv/
+result
+
+# jj
+.jj/
+
+# secrets
+.env
+.envrc
+.age-key
+
+# dependencies
+node_modules/
+
+# build/test output
+dist/
+coverage/
+*.tsbuildinfo
+
+# editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db

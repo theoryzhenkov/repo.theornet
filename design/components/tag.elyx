@@ -1,0 +1,37 @@
+use "assets/fonts/departure-mono-latin-400-normal.woff2"
+
+import "design/tokens/colors.elyx" as colorTokens
+import "design/tokens/lengths.elyx" as lengthTokens
+import "assets/svg/seals/theor.svg" as theorSeal
+
+export tag = frame {
+  doc: "Stuck-on label (.d-tag). Used for specimen annotations, project pills, and compact status labels.",
+  left: 40px,
+  top: 40px,
+  layout: {stack: {align-items: .center, item-gap: 7px}},
+  fill: colorTokens.palette.paper-light,
+  border: {color: colorTokens.palette.ink, width: lengthTokens.borders.tactile},
+  shadow: {
+    drop-shadow: {
+      color: colorTokens.palette.ink,
+      offset: point(3px, 3px),
+      blur-radius: 0px,
+      spread: 0px
+    }
+  },
+  padding: [4px, 8px, 3px],
+  children: [seal, label],
+
+  seal = asset {
+    width: 16px,
+    height: 16px,
+    contents: theorSeal
+  }
+
+  label = text {
+    fill: colorTokens.palette.ink,
+    contents: "SPECIMEN 01",
+    font-size: 12,
+    font-family: "Departure Mono"
+  }
+}

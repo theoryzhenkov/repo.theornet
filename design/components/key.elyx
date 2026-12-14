@@ -1,0 +1,42 @@
+use "assets/fonts/departure-mono-latin-400-normal.woff2"
+
+import "design/tokens/colors.elyx" as colorTokens
+import "design/tokens/lengths.elyx" as lengthTokens
+
+@variants(keyQuiet)
+export key = frame {
+  doc: "Primary tactile pressable button (.key). Sharp corners, 2px ink border, 4px hard ink offset shadow.",
+  left: 40px,
+  top: 40px,
+  layout: {stack: {align-items: .center, item-gap: 8px}},
+  fill: colorTokens.palette.lime,
+  border: {color: colorTokens.palette.ink, width: lengthTokens.borders.tactile},
+  shadow: {
+    drop-shadow: {
+      color: colorTokens.palette.ink,
+      offset: point(4px, 4px),
+      blur-radius: 0px,
+      spread: 0px
+    }
+  },
+  padding: [10px, 14px, 9px],
+  children: label,
+
+  label = text {
+    fill: colorTokens.palette.ink,
+    contents: "PRIMARY ACTION",
+    font-size: 13,
+    font-family: "Departure Mono"
+  }
+}
+
+export keyQuiet = frame : key {
+  doc: "Secondary tactile button (.key-quiet) on warm paper-light.",
+  left: 40px,
+  top: 120px,
+  fill[0].color: colorTokens.palette.paper-light,
+
+  label {
+    contents: "SECONDARY ACTION"
+  }
+}

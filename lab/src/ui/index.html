@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brand lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-row">
+        <strong class="app-name">Brand lab</strong>
+        <select id="round-select" aria-label="Round"></select>
+        <span id="progress" class="muted"></span>
+        <label class="toggle"><input type="checkbox" id="hide-voted" /> Hide voted</label>
+        <span id="save-status" class="muted"></span>
+      </div>
+    </header>
+    <main>
+      <section id="intro" class="intro"></section>
+      <section id="cards" class="cards"></section>
+      <section class="round-comment">
+        <h2>Anything about the batch as a whole?</h2>
+        <p class="muted">Patterns you noticed, what's missing, what you'd like more of next round.</p>
+        <textarea id="round-comment" rows="5"></textarea>
+      </section>
+    </main>
+    <div id="lightbox" class="lightbox" hidden>
+      <button type="button" class="lightbox-close" aria-label="Close">×</button>
+      <div class="lightbox-scroll"><img alt="" /></div>
+    </div>
+    <script type="module" src="./app.ts"></script>
+  </body>
+</html>

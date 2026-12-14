@@ -1,0 +1,72 @@
+use "assets/fonts/departure-mono-latin-400-normal.woff2"
+
+import "design/tokens/colors.elyx" as colorTokens
+import "assets/svg/seals/theor.svg" as theorSeal
+
+export head = frame {
+  doc: "Shared top bar (.d-head): theor seal + pixel wordmark, nav links with cobalt active rule, and tactile toggle.",
+  left: 40px,
+  top: 40px,
+  width: 1040px,
+  layout: {
+    stack: {
+      justify-content: .space-between,
+      align-items: .center,
+      item-gap: 24px
+    }
+  },
+  fill: colorTokens.palette.paper,
+  padding: [20px, 32px],
+  children: [brand, nav],
+
+  brand = frame {
+    layout: {stack: {align-items: .center, item-gap: 11px}},
+    children: [brandSeal, brandName],
+
+    brandSeal = asset {
+      width: 28px,
+      height: 28px,
+      contents: theorSeal
+    }
+
+    brandName = text {
+      fill: colorTokens.palette.ink,
+      contents: "THEOR",
+      font-size: 22,
+      font-family: "Departure Mono"
+    }
+  }
+
+  nav = frame {
+    layout: {stack: {align-items: .center, item-gap: 22px}},
+    children: [linkWriting, linkProjects, linkAbout],
+
+    linkWriting = frame {
+      layout: {stack: {direction: .column}},
+      border: {color: colorTokens.palette.cobalt, width: 2px, sides: .bottom},
+      padding: [0px, 0px, 3px],
+      children: writingLabel,
+
+      writingLabel = text {
+        fill: colorTokens.palette.ink,
+        contents: "WRITING",
+        font-size: 13,
+        font-family: "Departure Mono"
+      }
+    }
+
+    linkProjects = text {
+      fill: colorTokens.palette.ink,
+      contents: "PROJECTS",
+      font-size: 13,
+      font-family: "Departure Mono"
+    }
+
+    linkAbout = text {
+      fill: colorTokens.palette.ink,
+      contents: "ABOUT",
+      font-size: 13,
+      font-family: "Departure Mono"
+    }
+  }
+}

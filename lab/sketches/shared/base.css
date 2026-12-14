@@ -1,0 +1,611 @@
+/* Shared skeleton for the direction sketches: fonts, layout, and the neutral
+   chrome of the identity sheet. Each direction's style.css supplies the look. */
+
+@font-face {
+  font-family: "Departure Mono";
+  src: url("/sketch-fonts/departure-mono/departure-mono-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction";
+  src: url("/sketch-fonts/redaction/redaction-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction";
+  font-style: italic;
+  src: url("/sketch-fonts/redaction/redaction-latin-400-italic.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction";
+  font-weight: 700;
+  src: url("/sketch-fonts/redaction/redaction-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 20";
+  src: url("/sketch-fonts/redaction-20/redaction-20-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 20";
+  font-weight: 700;
+  src: url("/sketch-fonts/redaction-20/redaction-20-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 35";
+  src: url("/sketch-fonts/redaction-35/redaction-35-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 35";
+  font-weight: 700;
+  src: url("/sketch-fonts/redaction-35/redaction-35-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 50";
+  src: url("/sketch-fonts/redaction-50/redaction-50-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 50";
+  font-weight: 700;
+  src: url("/sketch-fonts/redaction-50/redaction-50-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 70";
+  src: url("/sketch-fonts/redaction-70/redaction-70-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Redaction 70";
+  font-weight: 700;
+  src: url("/sketch-fonts/redaction-70/redaction-70-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Literata";
+  src: url("/sketch-fonts/literata/literata-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: italic;
+  src: url("/sketch-fonts/literata/literata-latin-400-italic.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Literata";
+  font-weight: 600;
+  src: url("/sketch-fonts/literata/literata-latin-600-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Literata";
+  font-weight: 700;
+  src: url("/sketch-fonts/literata/literata-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/sketch-fonts/instrument-sans/instrument-sans-latin-400-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: italic;
+  src: url("/sketch-fonts/instrument-sans/instrument-sans-latin-400-italic.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 600;
+  src: url("/sketch-fonts/instrument-sans/instrument-sans-latin-600-normal.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 700;
+  src: url("/sketch-fonts/instrument-sans/instrument-sans-latin-700-normal.woff2") format("woff2");
+  font-display: block;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+img {
+  max-width: 100%;
+}
+
+.meta {
+  font-family: "Departure Mono", ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: none;
+}
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ---- site chrome ---- */
+.site-head,
+.site-foot {
+  position: relative;
+}
+.band {
+  height: var(--band-h, 0px);
+}
+.head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+.mark {
+  width: 30px;
+  height: 30px;
+  flex: none;
+}
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+.site-nav a {
+  color: inherit;
+  text-decoration: none;
+}
+.foot-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 20px;
+  padding-bottom: 28px;
+}
+.foot-row a {
+  color: inherit;
+}
+
+/* ---- article ---- */
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 680px) minmax(0, 1fr);
+  column-gap: 56px;
+  padding: 44px 0 72px;
+}
+.article-head,
+.prose {
+  grid-column: 1;
+}
+.toc {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  padding-bottom: 8px;
+}
+.toc ol {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+}
+.toc a {
+  color: inherit;
+  text-decoration: none;
+}
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 18px 0 0;
+}
+.article-meta div {
+  display: flex;
+  gap: 8px;
+}
+.article-meta dt {
+  opacity: 0.6;
+}
+.article-meta dd {
+  margin: 0;
+}
+.sidenote {
+  float: right;
+  clear: right;
+  width: 240px;
+  margin: 4px -296px 12px 0;
+}
+.life-fig {
+  margin: 32px 0;
+}
+.life-fig canvas {
+  height: auto;
+  aspect-ratio: var(--fig-ratio, 16 / 6);
+}
+.life-fig canvas[data-regrow] {
+  cursor: pointer;
+}
+.life-fig figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+}
+.rule {
+  height: var(--rule-h, 0px);
+  margin: 36px 0;
+}
+.callout p {
+  margin: 0;
+}
+
+/* ---- home ---- */
+.home {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 44px 36px;
+  padding-top: 44px;
+  padding-bottom: 80px;
+}
+.home > section {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+.home > .intro {
+  grid-column: 1 / span 9;
+}
+.home > .writing,
+.home > .who {
+  grid-column: 1 / span 7;
+}
+.home > .projects,
+.home > .notes {
+  grid-column: 8 / -1;
+}
+.home .life-fig {
+  margin: 0;
+}
+.home .life-fig canvas {
+  aspect-ratio: var(--hero-ratio, 16 / 5);
+}
+.entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.entry {
+  display: grid;
+  gap: 2px;
+}
+.entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.thumb {
+  display: none;
+}
+.elsewhere dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 0;
+}
+.elsewhere dl div {
+  display: flex;
+  gap: 8px;
+}
+.elsewhere dt {
+  opacity: 0.6;
+}
+.elsewhere dd {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .wrap {
+    padding: 0 18px;
+  }
+  article {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 28px;
+  }
+  .toc {
+    display: none;
+  }
+  .sidenote {
+    float: none;
+    width: auto;
+    margin: 16px 0;
+  }
+  .home {
+    gap: 32px 0;
+    padding-top: 28px;
+  }
+  .home > section,
+  .home > .intro,
+  .home > .writing,
+  .home > .who,
+  .home > .projects,
+  .home > .notes {
+    grid-column: 1 / -1;
+  }
+  .life-fig canvas,
+  .home .life-fig canvas {
+    aspect-ratio: 4 / 3;
+  }
+  .hint {
+    display: none;
+  }
+}
+
+/* ---- identity sheet: neutral chrome, so the assets are what gets judged ---- */
+html body.page-identity,
+html body.page-glyphs {
+  background: #e4e4e1;
+  color: #222;
+  font:
+    14px / 1.4 system-ui,
+    sans-serif;
+}
+.sheet {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 28px 96px;
+}
+.sheet > .sheet-title {
+  font:
+    600 20px / 1.3 system-ui,
+    sans-serif;
+  margin: 0 0 8px;
+}
+.sheet-title span {
+  font-weight: 400;
+  color: #777;
+}
+.sheet > section {
+  margin-top: 40px;
+}
+.sheet > section > h2 {
+  font:
+    500 12px / 1.3 system-ui,
+    sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #666;
+  margin: 0 0 14px;
+}
+.av-row,
+.family {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 22px 28px;
+}
+.av,
+.family figure {
+  margin: 0;
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+}
+.av figcaption,
+.family figcaption {
+  font:
+    11px system-ui,
+    sans-serif;
+  color: #777;
+}
+.av-frame {
+  display: block;
+  overflow: hidden;
+}
+.av-round {
+  border-radius: 50%;
+}
+.av-square {
+  border-radius: 16%;
+}
+
+.banner {
+  position: relative;
+  aspect-ratio: 3 / 1;
+  overflow: hidden;
+  container-type: inline-size;
+}
+.banner canvas,
+.og canvas[data-life="card"] {
+  position: absolute;
+  inset: 0;
+}
+.banner-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 0.6cqw;
+  padding: 4cqw 5cqw;
+  text-align: right;
+}
+.banner .meta {
+  font-size: 1.45cqw;
+}
+.b-name {
+  font-size: 6cqw;
+  line-height: 1.05;
+}
+
+.profile {
+  width: 600px;
+  max-width: 100%;
+  background: #fff;
+  border: 1px solid #d0d0cc;
+  border-radius: 16px;
+  overflow: hidden;
+  font:
+    15px / 1.4 system-ui,
+    sans-serif;
+  color: #0f1419;
+}
+.profile-body {
+  position: relative;
+  padding: 0 16px 16px;
+  display: grid;
+}
+.profile-avatar {
+  width: 134px;
+  height: 134px;
+  margin-top: -68px;
+  border: 4px solid #fff;
+  background: #fff;
+}
+.profile-body strong {
+  font-size: 20px;
+  margin-top: 8px;
+}
+.profile-handle {
+  color: #536471;
+}
+.profile-body p {
+  margin: 10px 0 0;
+}
+
+.og {
+  position: relative;
+  aspect-ratio: 1200 / 630;
+  max-width: 880px;
+  overflow: hidden;
+  container-type: inline-size;
+}
+.og-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5.5cqw 6cqw;
+}
+.og .meta {
+  font-size: 1.9cqw;
+}
+.og-site {
+  display: flex;
+  align-items: center;
+  gap: 1.4cqw;
+}
+.og .mark {
+  width: 4.6cqw;
+  height: 4.6cqw;
+}
+.og-title {
+  font-size: 8cqw;
+  line-height: 1.02;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 20px;
+}
+.swatch {
+  width: 96px;
+  height: 72px;
+}
+.sw1 {
+  background: var(--sw1);
+}
+.sw2 {
+  background: var(--sw2);
+}
+.sw3 {
+  background: var(--sw3);
+}
+.sw4 {
+  background: var(--sw4);
+}
+.sw5 {
+  background: var(--sw5);
+}
+.sw6 {
+  background: var(--sw6);
+}
+.specimen {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 28px 32px;
+  max-width: 760px;
+}
+.specimen p {
+  margin: 0 0 12px;
+}
+.specimen p:last-child {
+  margin: 0;
+}
+
+/* ---- sketch switcher (dev aid) ---- */
+.switcher {
+  position: fixed;
+  left: 10px;
+  bottom: 10px;
+  z-index: 50;
+  display: flex;
+  gap: 8px;
+  padding: 5px 9px;
+  background: #111;
+  color: #fff;
+  border-radius: 4px;
+  opacity: 0.28;
+  transition: opacity 0.15s;
+}
+.switcher:hover {
+  opacity: 1;
+}
+.switcher a {
+  color: #bbb;
+  text-decoration: none;
+}
+.switcher a[aria-current] {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Keep the sheet title neutral whatever the direction does to headings. */
+.sheet > .sheet-title {
+  text-transform: none;
+  letter-spacing: 0;
+  -webkit-font-smoothing: auto;
+}
