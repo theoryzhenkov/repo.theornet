@@ -1,19 +1,21 @@
 ---
 scope: L0
 summary: "Entry point for the theor.net visual identity ('Overgrown signal') and @theornet/brand package."
-modified: 2026-12-18
-reviewed: 2026-12-18
 ---
 
-# theor.net Brand Language (`theor-brand`)
+# theor.net Brand Language
 
-Canonical reference repository:
+Canonical reference repository for the `theor.net` visual identity ("Overgrown signal") across the personal site (`home.theor.net`) and all utility apps (`schedule`, `posthaste`, `special`, `call`, `cue`, `graph`, `blank`).
 
 - **Local:** `/Users/theor/local/theornet/prj.theornet/repo.brand.prj_theornet`
 - **GitHub:** `theoryzhenkov/repo.brand.prj_theornet` (package `@theornet/brand`)
 
-Before making visual, typography, color, layout, mark/seal, or Elyx design decisions on any `theor.net` website or app (`home`, `schedule`, `posthaste`, `special`, `call`, `cue`, `graph`, `blank`):
+## Required Startup Routine {#startup}
 
-1. Load the **`theor-brand`** skill (`{{AGENT_HOME}}/skills/theor-brand/SKILL.md`).
-2. Read the canonical brand specification at `/Users/theor/local/theornet/prj.theornet/repo.brand.prj_theornet/BRAND.md`.
-3. Inspect the relevant rendered sheets in `/Users/theor/local/theornet/prj.theornet/repo.brand.prj_theornet/docs/references/` (`d-home.png`, `d-article.png`, `d-family.png`, `d-kit.png`, `d-script.png`).
+Before designing or styling any `theor.net` website, app, or Elyx screen:
+
+1. Read [`L1-brand.md`](L1-brand.md) for palette, typography, form contrast, and `@theornet/brand` / Elyx imports.
+2. Read the canonical specification at `/Users/theor/local/theornet/prj.theornet/repo.brand.prj_theornet/BRAND.md`.
+3. Inspect at least two relevant rendered reference sheets in `/Users/theor/local/theornet/prj.theornet/repo.brand.prj_theornet/docs/references/`:
+   - Editorial / personal site: `d-home.png`, `d-article.png`, `d-script.png`
+   - Utility apps / chrome / rail: `d-family.png`, `d-kit.png`
