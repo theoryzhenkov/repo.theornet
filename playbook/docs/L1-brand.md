@@ -31,7 +31,7 @@ Add `@theornet/brand` to `elyx.json` in downstream repos:
 ```json
 {
   "dependencies": {
-    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.brand.prj_theornet.git#^0.1.0"
+    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.1.0"
   }
 }
 ```

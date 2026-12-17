@@ -3,7 +3,7 @@ scope: root
 summary: "theor.net visual identity ('Overgrown signal'): tokens, marks & seals, Frames script, Elyx design system, and brand lab"
 ---
 
-# repo.brand.prj_theornet (`@theornet/brand`)
+# repo.theornet (`@theornet/brand`)
 
 Canonical visual identity and design system for **theor.net** and its family of projects (**Direction D — Overgrown signal**).
 
