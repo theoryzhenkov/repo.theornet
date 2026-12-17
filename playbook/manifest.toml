@@ -1,0 +1,7 @@
+schema = 1
+id = "theor-brand"
+description = "theor.net visual identity ('Overgrown signal') and Elyx brand guidelines"
+
+[[triggers]]
+doc = "L0-brand"
+when = "Building, redesigning, or styling theor.net or any theor.net project/app (schedule, posthaste, special, call, cue, graph, blank)"
