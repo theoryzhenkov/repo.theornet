@@ -15,16 +15,16 @@ Start with **[BRAND.md](BRAND.md)** for the complete design specification, usage
 
 ## What's Inside
 
-| Path                    | Purpose                                                                                                                                       |
-| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| `BRAND.md`              | Canonical written brand specification, anti-patterns, and site vs. app adaptation guide                                                       |
-| `tokens/`               | Single-source `tokens.json` + generated `tokens.css` and Tailwind v4 `tailwind.css`                                                           |
-| `brand/`                | Strict TypeScript library (`@theornet/brand`): tokens, project registry, 3×3 lattice marks & seals (SVG), Frames Lojban script (SVG + Canvas) |
-| `assets/`               | Generated static SVGs (`marks/`, `seals/`, `seals-knockout/`, `script/`) and bundled OFL fonts (`fonts/`)                                     |
-| `design/` + `elyx.json` | Exportable Elyx design system (tokens + core UI components: `key`, `tag`, `callout`, `head`, `rail`, `window`)                                |
-| `docs/references/`      | Rendered Direction D reference sheets (`d-home`, `d-article`, `d-family`, `d-kit`, `d-script`)                                                |
-| `skills/theor-brand/`   | Reusable agent skill for applying this identity across downstream repos                                                                       |
-| `lab/`                  | Brand exploration dashboard, sketch renderer, and capture pipeline (reads external rounds from `../brand-research/`)                          |
+| Path                           | Purpose                                                                                                                                       |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `BRAND.md`                     | Canonical written brand specification, anti-patterns, and site vs. app adaptation guide                                                       |
+| `tokens/`                      | Single-source `tokens.json` + generated `tokens.css` and Tailwind v4 `tailwind.css`                                                           |
+| `brand/`                       | Strict TypeScript library (`@theornet/brand`): tokens, project registry, 3×3 lattice marks & seals (SVG), Frames Lojban script (SVG + Canvas) |
+| `assets/`                      | Generated static SVGs (`marks/`, `seals/`, `seals-knockout/`, `script/`) and bundled OFL fonts (`fonts/`)                                     |
+| `design/` + `elyx.json`        | Exportable Elyx design system (tokens + core UI components: `key`, `tag`, `callout`, `head`, `rail`, `window`)                                |
+| `docs/references/`             | Rendered Direction D reference sheets (`d-home`, `d-article`, `d-family`, `d-kit`, `d-script`)                                                |
+| `playbook/skills/theor-brand/` | Reusable agent skill for applying this identity across downstream repos                                                                       |
+| `lab/`                         | Brand exploration dashboard, sketch renderer, and capture pipeline (reads external rounds from `../brand-research/`)                          |
 
 ## Quick Commands
 

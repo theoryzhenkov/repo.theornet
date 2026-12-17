@@ -89,7 +89,7 @@ describe("@theornet/brand core", () => {
       "design/components/head.elyx",
       "design/components/rail.elyx",
       "design/components/window.elyx",
-      "skills/theor-brand/SKILL.md",
+      "playbook/skills/theor-brand/SKILL.md",
       "assets/fonts/departure-mono-latin-400-normal.woff2",
       "assets/fonts/instrument-sans-latin-400-normal.woff2",
       "assets/fonts/redaction-latin-400-normal.woff2",
