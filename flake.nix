@@ -52,6 +52,7 @@
                 "sops"
                 "age"
                 "copier"
+                "special"
               ]
               ++ fragmentPackages;
 

@@ -13,7 +13,7 @@ Canonical visual identity for **theor.net** (`@theornet/brand`, Direction D — 
 - Use `just` for task running. See `just --list` for available commands.
 - Template updates use `just template update` (runs `copier update`).
 - Secrets are managed with `sops` + `age`. Never commit `.env` or `.age-key`.
-- Documentation follows the [SPECial](https://the-o-space.github.io/special/) standard. See `special.conf.toml`.
+- Documentation follows the [SPECial v0.2](https://theoryzhenkov.github.io/SPECial/) standard. See `special.conf.toml` and use the `special` CLI (provided by the flake devShell).
 
 ## Bun / TypeScript
 

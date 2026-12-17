@@ -1,10 +1,6 @@
 ---
-
 scope: root
 summary: "theor.net visual identity ('Overgrown signal'): tokens, marks & seals, Frames script, Elyx design system, and brand lab"
-modified: 2026-12-17
-reviewed: 2026-12-17
-dependents: []
 ---
 
 # repo.brand.prj_theornet (`@theornet/brand`)
