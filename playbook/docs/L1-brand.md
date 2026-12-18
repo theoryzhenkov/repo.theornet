@@ -4,8 +4,8 @@ scope: L1
 summary: "Concrete @theornet/brand baseline kit ('Overgrown signal'): tokens, typography, tactile controls, 3x3 lattice seals, Frames Lojban script, and Elyx exports."
 depends:
 
-- playbook/docs/L0-theornet@68b9c630e1c8
-- playbook/docs/L1-design-principles@919a55873538
+- playbook/docs/L0-theornet@f56be673875e
+- playbook/docs/L1-design-principles@db793ceae958
 
 ---
 
