@@ -145,7 +145,7 @@ Not every surface should look like the home page hero. Match the intensity to th
 ### In Code (Astro, Tailwind v4, Bun, TypeScript, Vanilla Web)
 
 ```bash
-bun add github:theoryzhenkov/repo.theornet#v0.1.0
+bun add github:theoryzhenkov/repo.theornet#v0.2.0
 ```
 
 - **Plain CSS:** `@import "@theornet/brand/tokens.css";`
@@ -164,7 +164,7 @@ Add this repo as a Git dependency in a downstream project's `elyx.json`:
 ```json
 {
   "dependencies": {
-    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.1.0"
+    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.2.0"
   }
 }
 ```

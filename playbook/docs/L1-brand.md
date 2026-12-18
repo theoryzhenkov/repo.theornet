@@ -25,7 +25,7 @@ Concrete assets, tokens, and package exports for implementing theor.net surfaces
 
 ## 2. Canonical Package & File Exports {#exports}
 
-Never hand-draw marks or hand-code token values when canonical exports exist. Install in downstream Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.1.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
+Never hand-draw marks or hand-code token values when canonical exports exist. Install in downstream Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.2.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
 
 - **Tokens:** `@theornet/brand/tokens.css` (`brand/tokens/tokens.css`), `@theornet/brand/tailwind.css` (`brand/tokens/tailwind.css`, Tailwind v4 `@theme`), or `@theornet/brand/tokens` (`brand/tokens/tokens.json`).
 - **Marks & seals:** Pre-rendered SVGs in `brand/assets/svg/seals/` (paper-cut, universal), `brand/assets/svg/seals-knockout/` (true `<mask>` punch-through for web), and `brand/assets/svg/marks/` (`currentColor`), or programmatic `renderSealSvg()` / `renderMarkSvg()` from `@theornet/brand`. Seal proportions are fixed at `ratio = 0.62`, `stroke = 1/12`, `knockout = 1.08`.
@@ -39,7 +39,7 @@ Never hand-draw marks or hand-code token values when canonical exports exist. In
 ```json
 {
   "dependencies": {
-    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.1.0"
+    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.2.0"
   }
 }
 ```

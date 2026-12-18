@@ -1,6 +1,6 @@
 {
   "name": "@theornet/brand",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "theor.net umbrella repo & visual identity ('Overgrown signal'): tokens, pinned 3x3 lattice marks & seals, Frames Lojban script, Elyx design system, and brand lab.",
   "private": false,
   "type": "module",
