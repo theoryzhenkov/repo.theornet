@@ -4,7 +4,7 @@ scope: L1
 summary: "Structured human-in-the-loop design exploration loop for new products and redesigns: domain reference voting boards before prototyping, divergent specimens, and freezing winners into project Playbook docs."
 depends:
 
-- playbook/docs/L0-theornet@aaf43b60b80f
+- playbook/docs/L0-theornet@c8570ab2ae6c
 - playbook/docs/L1-design-principles@f527744c7881
 - playbook/docs/L1-design-craft@3a7b6e984b03
 

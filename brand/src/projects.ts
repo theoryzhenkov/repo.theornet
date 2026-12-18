@@ -119,6 +119,17 @@ export const PROJECTS: Readonly<Record<ProjectId, ProjectEntry>> = {
     sign: "frame",
     markStatus: "picked",
   },
+  relay: {
+    id: "relay",
+    name: "relay",
+    host: "theor.net/relay",
+    does: "multi-agent coordination",
+    color: PROJECT_COLORS.relay,
+    code: "RL",
+    letter: "R",
+    sign: "orbit",
+    markStatus: "picked",
+  },
 };
 
 export const PROJECT_IDS = Object.keys(PROJECTS) as ProjectId[];
@@ -131,4 +142,5 @@ export const FAMILY_IDS: readonly ProjectId[] = [
   "cue",
   "graph",
   "blank",
+  "relay",
 ];

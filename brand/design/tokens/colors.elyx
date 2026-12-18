@@ -25,5 +25,6 @@ export projects = tokens {
   call: #7440d8,
   cue: #f2621d,
   graph: #0d7d78,
-  blank: #8c877b
+  blank: #8c877b,
+  relay: #c41e68
 }

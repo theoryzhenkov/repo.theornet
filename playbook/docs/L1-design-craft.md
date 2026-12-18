@@ -4,7 +4,7 @@ scope: L1
 summary: "Design craft for theor.net agents: how common AI UI habits contradict theor.net principles, concrete alternatives across surfaces, and a visual inspection loop grounded in judgment rather than quotas."
 depends:
 
-- playbook/docs/L0-theornet@aaf43b60b80f
+- playbook/docs/L0-theornet@c8570ab2ae6c
 - playbook/docs/L1-design-principles@f527744c7881
 
 ---

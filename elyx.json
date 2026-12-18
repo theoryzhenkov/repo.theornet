@@ -40,6 +40,7 @@
     "./seals/cue.svg": "./brand/assets/svg/seals/cue.svg",
     "./seals/graph.svg": "./brand/assets/svg/seals/graph.svg",
     "./seals/blank.svg": "./brand/assets/svg/seals/blank.svg",
+    "./seals/relay.svg": "./brand/assets/svg/seals/relay.svg",
     "./marks/theor.svg": "./brand/assets/svg/marks/theor.svg",
     "./marks/home.svg": "./brand/assets/svg/marks/home.svg",
     "./marks/posthaste.svg": "./brand/assets/svg/marks/posthaste.svg",
@@ -48,6 +49,7 @@
     "./marks/call.svg": "./brand/assets/svg/marks/call.svg",
     "./marks/cue.svg": "./brand/assets/svg/marks/cue.svg",
     "./marks/graph.svg": "./brand/assets/svg/marks/graph.svg",
-    "./marks/blank.svg": "./brand/assets/svg/marks/blank.svg"
+    "./marks/blank.svg": "./brand/assets/svg/marks/blank.svg",
+    "./marks/relay.svg": "./brand/assets/svg/marks/relay.svg"
   }
 }

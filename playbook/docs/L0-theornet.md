@@ -16,7 +16,7 @@ Per-project UI and layout decisions do not live here — each project owns its c
 
 ## Ecosystem & Project Registry {#projects}
 
-Every theor.net project carries a pinned 3x3 lattice mark and registered accent colour from `@theornet/brand`, while choosing the visual form that best fits its own medium and job:
+Every theor.net project carries a pinned 3x3 lattice mark and registered accent colour from `@theornet/brand`, while choosing the visual form that best fits its own medium and job. Small tools and project pages live under `theor.net/<project>` (starting with `theor.net/relay`); large standalone apps use `<project>.theor.net`:
 
 | Project     | Host                  | Repo (local / GitHub)    | Purpose                                                     | Accent    | Code |
 | ----------- | --------------------- | ------------------------ | ----------------------------------------------------------- | --------- | ---- |
@@ -29,6 +29,7 @@ Every theor.net project carries a pinned 3x3 lattice mark and registered accent 
 | `cue`       | `cue.theor.net`       | `repo.cue`               | Generative art                                              | `#f2621d` | `CU` |
 | `graph`     | `graph.theor.net`     | —                        | Map of the site's pages                                     | `#0d7d78` | `GR` |
 | `blank`     | `blank.theor.net`     | `blank`                  | Calmer browsing extension                                   | `#8c877b` | `BL` |
+| `relay`     | `theor.net/relay`     | `repo.relay`             | Multi-agent coordination                                    | `#c41e68` | `RL` |
 
 ## Startup Routine {#startup}
 

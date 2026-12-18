@@ -4,7 +4,7 @@ scope: L1
 summary: "Shared @theornet/brand primitives (3x3 lattice seals, Frames Lojban script, bundled fonts, Elyx exports) and the opt-in 'Overgrown Signal' pattern kit."
 depends:
 
-- playbook/docs/L0-theornet@aaf43b60b80f
+- playbook/docs/L0-theornet@c8570ab2ae6c
 - playbook/docs/L1-design-principles@f527744c7881
 
 ---
@@ -15,7 +15,7 @@ Canonical package exports (`@theornet/brand` from `theoryzhenkov/repo.theornet`,
 
 ## 1. Shared Identity Primitives (Use Across Projects) {#primitives}
 
-Install in Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.2.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
+Install in Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.3.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
 
 - **3x3 lattice marks & seals:** Pre-rendered SVGs in `brand/assets/svg/seals/` (paper-cut, universal), `brand/assets/svg/seals-knockout/` (true `<mask>` punch-through for web), and `brand/assets/svg/marks/` (`currentColor`), or programmatic `renderSealSvg()` / `renderMarkSvg()` from `@theornet/brand`. Seal proportions are fixed at `ratio = 0.62`, `stroke = 1/12`, `knockout = 1.08`. Never approximate a seal by hand.
 - **Project registry (`PROJECTS`):** Canonical project codes, hosts, and registered accent colours exported from `@theornet/brand/projects`.
@@ -39,7 +39,7 @@ An available visual kit built during our initial web explorations (tokens in `@t
 ```json
 {
   "dependencies": {
-    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.2.0"
+    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.3.0"
   }
 }
 ```

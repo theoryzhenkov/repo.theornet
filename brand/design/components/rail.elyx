@@ -11,6 +11,7 @@ import "brand/assets/svg/seals/call.svg" as callSeal
 import "brand/assets/svg/seals/cue.svg" as cueSeal
 import "brand/assets/svg/seals/graph.svg" as graphSeal
 import "brand/assets/svg/seals/blank.svg" as blankSeal
+import "brand/assets/svg/seals/relay.svg" as relaySeal
 
 @variants(railDeep)
 export rail = frame {
@@ -66,7 +67,8 @@ export rail = frame {
         sCall,
         sCue,
         sGraph,
-        sBlank
+        sBlank,
+        sRelay
       ],
 
       sHome = frame {
@@ -131,6 +133,13 @@ export rail = frame {
         height: 20px,
         opacity: 0.5,
         contents: blankSeal
+      }
+
+      sRelay = asset {
+        width: 20px,
+        height: 20px,
+        opacity: 0.5,
+        contents: relaySeal
       }
     }
   }

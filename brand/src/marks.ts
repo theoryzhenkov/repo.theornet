@@ -149,6 +149,15 @@ export const PICKS: Readonly<Record<ProjectId, Glyph>> = {
   ),
   posthaste: PROPOSED["posthaste:1"],
   graph: PROPOSED["graph:1"],
+  relay: makeGlyph(
+    [
+      [0, 0, 1, 0, "line"],
+      [1, 0, 2, 1, "arcFlip"],
+      [2, 2, 1, 2, "line"],
+      [1, 2, 0, 1, "arcFlip"],
+    ],
+    [1, 1],
+  ),
 };
 
 export function markByName(name: string): Glyph | undefined {

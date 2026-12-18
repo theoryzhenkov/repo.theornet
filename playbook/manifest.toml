@@ -4,7 +4,7 @@ description = "theor.net ecosystem map, shared first-principles design patterns,
 
 [[triggers]]
 doc = "L0-theornet"
-when = "Orienting in theor.net projects/repos (home, schedule, posthaste, special, call, cue, graph, blank) or starting work on any theor.net surface"
+when = "Orienting in theor.net projects/repos (home, schedule, posthaste, special, call, cue, graph, blank, relay) or starting work on any theor.net surface"
 
 [[triggers]]
 doc = "L1-design-principles"

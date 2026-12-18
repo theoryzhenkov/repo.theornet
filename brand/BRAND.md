@@ -78,6 +78,7 @@ All marks are drawn on the same **3×3 lattice** using straight bars, circular q
 | `cue`       | `cue.theor.net`       | Generative art                          | `#f2621d` | `CU` | Picked (sparkle)         |
 | `graph`     | `graph.theor.net`     | Map of the site's pages                 | `#0d7d78` | `GR` | Proposed (`graph:1`)     |
 | `blank`     | `blank.theor.net`     | Calmer browsing                         | `#8c877b` | `BL` | Picked (closed frame)    |
+| `relay`     | `theor.net/relay`     | Multi-agent coordination                | `#c41e68` | `RL` | Picked (signal orbit)    |
 
 ### Seal Geometry Rules (Do Not Eyeball)
 
@@ -141,7 +142,7 @@ Use this kit selectively:
 ### In Code (Astro, Tailwind v4, Bun, TypeScript, Vanilla Web)
 
 ```bash
-bun add github:theoryzhenkov/repo.theornet#v0.2.0
+bun add github:theoryzhenkov/repo.theornet#v0.3.0
 ```
 
 - **Plain CSS:** `@import "@theornet/brand/tokens.css";`
@@ -160,7 +161,7 @@ Add this repo as a Git dependency in a downstream project's `elyx.json`:
 ```json
 {
   "dependencies": {
-    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.2.0"
+    "brand": "git+ssh://git@github.com/theoryzhenkov/repo.theornet.git#^0.3.0"
   }
 }
 ```

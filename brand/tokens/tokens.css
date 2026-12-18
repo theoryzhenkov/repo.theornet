@@ -26,6 +26,7 @@
   --theor-project-cue: #f2621d;
   --theor-project-graph: #0d7d78;
   --theor-project-blank: #8c877b;
+  --theor-project-relay: #c41e68;
 
   /* Convenient short aliases + typography + tactile objects */
   --paper: var(--theor-paper);
