@@ -1,11 +1,15 @@
 schema = 1
 id = "theornet"
-description = "theor.net ecosystem map, project registry, and 'Overgrown signal' visual identity"
+description = "theor.net ecosystem map, first-principles design philosophy, and @theornet/brand baseline kit"
 
 [[triggers]]
 doc = "L0-theornet"
-when = "Orienting in theor.net projects/repos (home, schedule, posthaste, special, call, cue, graph, blank) or starting design/brand work on any theor.net surface"
+when = "Orienting in theor.net projects/repos (home, schedule, posthaste, special, call, cue, graph, blank) or starting work on any theor.net surface"
+
+[[triggers]]
+doc = "L1-design-principles"
+when = "Designing, styling, or shaping the mood, aesthetics, generative/simulation layer, ciphers, or interaction feel of any theor.net website, app, or artefact"
 
 [[triggers]]
 doc = "L1-brand"
-when = "Implementing theor.net visual tokens, typography, tactile controls, seals/marks, Frames script, or Elyx components"
+when = "Implementing the @theornet/brand baseline kit (tokens, typography, tactile controls, seals/marks, Frames script, or Elyx components)"

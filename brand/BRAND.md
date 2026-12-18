@@ -1,12 +1,25 @@
 # theor.net Brand Language — Overgrown Signal
 
-> **For agents:** Read this file before designing or styling any theor.net website, app, or artefact. View the rendered sheets in [`references/`](references/) (`d-home.png`, `d-article.png`, `d-family.png`, `d-kit.png`, `d-script.png`) so you calibrate visually, not from hex codes alone.
+> **For agents:** Read [`../playbook/docs/L1-design-principles.md`](../playbook/docs/L1-design-principles.md) first for the universal theor.net design philosophy, then use this document as the concrete specification for the **Overgrown Signal** baseline visual kit (`@theornet/brand`). View the rendered sheets in [`references/`](references/) (`d-home.png`, `d-article.png`, `d-family.png`, `d-kit.png`, `d-script.png`) so you calibrate visually, not from hex codes alone.
 
-## 1. Core Aesthetic ("Overgrown Signal")
+## 0. First Principles (Summary)
 
-The identity pairs **warm archival paper** with **crisp digital signal** (cobalt, pixel monospace, sharp-cornered tactile objects) and **unframed organic growth** (Bayer-dithered lichen/moss, pixel vines, subtle parallax).
+The visual kit below is one concrete expression of theor.net's underlying design principles (full guide in `playbook/docs/L1-design-principles.md`):
 
-Four rules define the look:
+- **Calm surface, simulation leaking through:** Warmth, empty space, restrained copy, and high readability first (Gwern, Asterisk, Low-Tech Solar), with computational texture leaking through via ordered dithering, pixel grain, crisp hover micro-interactions, or live algorithmic state (Marathon, Obra Dinn, Queen's Domain, Animal Well).
+- **Technology embedded in nature:** Structured geometry in productive dissonance with chaotic, evolutionary, living forms (inconvergent, Lenia, growth algorithms, pixel vines). Reject neat geometric symmetry (Girih, Emma Kunz, Haeckel) and cartoonish illustration.
+- **Mystery through math, logic, and ciphers:** Grounded in _Anathem_-style rigour, formal notation, and real hidden keys (the Frames Lojban abugida and deterministic 3x3 lattice marks) — never unscientific mysticism or medieval manuscript tropes.
+- **Graphic realism, tactile physicality, and mixed media:** Bold symbols, owned colours, dramatic scale contrast, and pressable hardware controls (Marathon, Teenage Engineering, Byrne's Euclid, Antikythera).
+- **Interactive depth and secret backrooms:** Live algorithmic art, 2.5D layering/parallax, and hidden meta-layers (`ertdfgcvb` / `play.core`), always keeping a calm, legible primary path.
+- **Hub collage vs. focused product:** `home.theor.net` blends these aesthetics as a coherent collage; each product picks one unified facet suited to its job and audience while preserving the invariants (3x3 lattice seal + owned project colour, shared family anchor/rail, and real craft over generic SaaS gloss).
+
+---
+
+## 1. Baseline Kit Aesthetic ("Overgrown Signal")
+
+The baseline kit pairs **warm archival paper** with **crisp digital signal** (cobalt, pixel monospace, sharp-cornered tactile objects) and **unframed organic growth** (Bayer-dithered lichen/moss, pixel vines, subtle parallax).
+
+Four rules define the baseline kit:
 
 1. **Unframed imagery, sharp-framed controls.** Organic artwork, photographs, dithered masses, and script sit directly on the paper with _no_ boxes or rounded cards around them. By contrast, interactive controls (`.key`, `.d-tag`, toggles, app windows) look like physical pressable objects: sharp `0px` corners, `2px solid #141414` borders, and hard `3px`/`4px` solid ink offset shadows.
 2. **Paper strips behind display text over art.** When a headline crosses imagery, wrap inline spans in `--paper` (`#eee9dc`) padding (`box-decoration-break: clone`) rather than putting a heavy card behind the whole hero.

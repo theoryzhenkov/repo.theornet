@@ -1,12 +1,12 @@
 ---
 
 scope: L0
-summary: "theor.net ecosystem map, project registry, and entry point to the 'Overgrown signal' brand system in repo.theornet/brand/."
+summary: "theor.net ecosystem map, project registry, and entry point to theor.net design principles and the @theornet/brand baseline kit."
 ---
 
-# theor.net Ecosystem & Brand Entry Point
+# theor.net Ecosystem & Design Entry Point
 
-`theoryzhenkov/repo.theornet` is the umbrella repository for **theor.net** — holding the canonical visual identity (**"Overgrown signal"**, `@theornet/brand`) under [`brand/`](/Users/theor/local/theornet/prj.theornet/repo.theornet/brand), the root [`elyx.json`](/Users/theor/local/theornet/prj.theornet/repo.theornet/elyx.json) design library export, and Playbook documentation for all theor.net sites and apps.
+`theoryzhenkov/repo.theornet` is the umbrella repository for **theor.net**. It holds the design philosophy (`playbook/docs/L1-design-principles.md`), the canonical baseline visual kit (**"Overgrown signal"**, `@theornet/brand`) under [`brand/`](/Users/theor/local/theornet/prj.theornet/repo.theornet/brand), the root [`elyx.json`](/Users/theor/local/theornet/prj.theornet/repo.theornet/elyx.json) library export, and Playbook docs for all theor.net sites and apps.
 
 - **Local checkout:** `/Users/theor/local/theornet/prj.theornet/repo.theornet`
 - **GitHub:** `theoryzhenkov/repo.theornet` (package `@theornet/brand`)
@@ -14,7 +14,7 @@ summary: "theor.net ecosystem map, project registry, and entry point to the 'Ove
 
 ## Ecosystem & Project Registry {#projects}
 
-Every theor.net surface shares one visual language, one 3×3 lattice mark grammar, and the shared cross-project footer rail (`.d-rail`), differentiated by each project's pinned mark and accent color:
+Every theor.net surface shares the first-principles design values in `L1-design-principles.md`, the 3x3 lattice mark grammar, and a shared family anchor (`.d-rail` or common banner/footnote). `home.theor.net` combines these aesthetics as a coherent collage; each product picks a focused expression suited to its job, differentiated by its pinned mark and accent colour:
 
 | Project     | Host                  | Repo (local / GitHub)    | Purpose                                                     | Accent    | Code |
 | ----------- | --------------------- | ------------------------ | ----------------------------------------------------------- | --------- | ---- |
@@ -32,8 +32,8 @@ Every theor.net surface shares one visual language, one 3×3 lattice mark gramma
 
 Before designing, building, or styling any theor.net website, utility app, or Elyx screen:
 
-1. Read [`L1-brand.md`](L1-brand.md) for visual guardrails, canonical `@theornet/brand` imports, editorial vs. utility rules, and Elyx integration.
-2. Read the full canonical specification at `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/BRAND.md`.
-3. Inspect at least two relevant rendered reference sheets in `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/references/`:
+1. Read [`L1-design-principles.md`](L1-design-principles.md) first to align on mood, simulation leaks, generative chaos, math-grounded ciphers, graphic realism, interactive backrooms, and hub-collage vs. focused-product calibration.
+2. Read [`L1-brand.md`](L1-brand.md) for the concrete `@theornet/brand` baseline kit ("Overgrown signal"), canonical tokens, 3x3 lattice marks/seals, Frames Lojban script API, and Elyx integration.
+3. Read `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/BRAND.md` and inspect at least two rendered reference sheets in `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/references/`:
    - Editorial / personal site (`home`): `d-home.png`, `d-article.png`, `d-script.png`
    - Utility apps / chrome / rail (`schedule`, `posthaste`, `special`, etc.): `d-family.png`, `d-kit.png`
