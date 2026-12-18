@@ -4,7 +4,7 @@ scope: L1
 summary: "Shared @theornet/brand primitives (3x3 lattice seals, Frames Lojban script, bundled fonts, Elyx exports) and the opt-in 'Overgrown Signal' pattern kit."
 depends:
 
-- playbook/docs/L0-theornet@d6da6e9fa76f
+- playbook/docs/L0-theornet@aaf43b60b80f
 - playbook/docs/L1-design-principles@f527744c7881
 
 ---

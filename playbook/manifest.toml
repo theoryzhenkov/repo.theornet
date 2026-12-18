@@ -19,5 +19,9 @@ doc = "L1-design-craft"
 when = "Building or reviewing layouts, UI, CSS, micro-interactions, or frontend craft for any theor.net website or app (avoiding AI UI slop and running visual inspection)"
 
 [[triggers]]
+doc = "L1-design-loop"
+when = "Establishing a new product visual identity, redesigning an app or surface without frozen specimens, creating moodboards/prototypes, or running reference voting rounds"
+
+[[triggers]]
 doc = "L1-brand"
 when = "Consuming @theornet/brand shared primitives (3x3 seals/marks, Frames script, bundled fonts, Elyx assets) or the opt-in 'Overgrown Signal' web pattern kit"

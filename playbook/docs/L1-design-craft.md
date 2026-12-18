@@ -4,7 +4,7 @@ scope: L1
 summary: "Design craft for theor.net agents: how common AI UI habits contradict theor.net principles, concrete alternatives across surfaces, and a visual inspection loop grounded in judgment rather than quotas."
 depends:
 
-- playbook/docs/L0-theornet@d6da6e9fa76f
+- playbook/docs/L0-theornet@aaf43b60b80f
 - playbook/docs/L1-design-principles@f527744c7881
 
 ---
@@ -16,6 +16,8 @@ Good design comes from understanding why a choice works for a specific surface, 
 ## 1. Match Structure to the Job {#judgment}
 
 A personal homepage, a long-form essay, a scheduling tool, and a dense spreadsheet solve different problems and should not share one layout template. What makes them all feel like theor.net is intentionality: clear hierarchy, honest materiality, disciplined colour, and subtle signs of life or craft rather than generic defaults.
+
+If the project does not yet have its own established visual specimens (for instance, designing a new desktop app or running a full redesign), run [`L1-design-loop.md`](L1-design-loop.md) first to calibrate taste on real domain references with the user before building prototypes.
 
 Before writing layout code, spend thirty seconds articulating a brief intent for the surface:
 

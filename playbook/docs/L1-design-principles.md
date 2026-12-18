@@ -4,7 +4,7 @@ scope: L1
 summary: "Universal first-principles design patterns for theor.net: mood, simulation leaks, organic generative chaos, math-grounded ciphers, graphic realism, interactive depth, and shared vibe without interfering with product purpose."
 depends:
 
-- playbook/docs/L0-theornet@d6da6e9fa76f
+- playbook/docs/L0-theornet@aaf43b60b80f
 
 ---
 

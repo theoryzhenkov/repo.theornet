@@ -36,5 +36,5 @@ Before designing or styling a theor.net website, app, or artefact:
 
 1. Read [`L1-design-principles.md`](L1-design-principles.md) and [`L1-references.md`](L1-references.md) to align on the shared vibe, anti-patterns, and visual references (plus local moodboards under `brand-research/moodboards/`).
 2. Read [`L1-design-craft.md`](L1-design-craft.md) for principle-driven design judgment, common AI failure modes, and the visual render-and-inspect loop.
-3. Check the target project's own docs or Playbook bundle for project-specific UI decisions.
+3. Check the target project's own docs or Playbook bundle for frozen visual specimens and project-specific UI decisions. If the project does not yet have its own frozen visual identity (or you are running a major redesign / moodboard exploration), follow [`L1-design-loop.md`](L1-design-loop.md) first instead of one-shotting prototypes from prose.
 4. Read [`L1-brand.md`](L1-brand.md) (and `brand/BRAND.md`) when pulling shared primitives (canonical 3x3 seals, Frames script, fonts, Elyx) or selectively adopting patterns from the opt-in "Overgrown Signal" kit. Treat `brand/references/d-*.png` as one web-direction specimen, not a mandatory template for every product.
