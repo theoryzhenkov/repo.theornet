@@ -1,22 +1,22 @@
 {
   "name": "@theornet/brand",
   "version": "0.1.0",
-  "description": "theor.net visual identity ('Overgrown signal'): tokens, pinned 3x3 lattice marks & seals, Frames Lojban script, Elyx design system, and brand lab.",
+  "description": "theor.net umbrella repo & visual identity ('Overgrown signal'): tokens, pinned 3x3 lattice marks & seals, Frames Lojban script, Elyx design system, and brand lab.",
   "private": false,
   "type": "module",
   "exports": {
-    ".": "./brand/index.ts",
-    "./tokens": "./tokens/tokens.json",
-    "./tokens.css": "./tokens/tokens.css",
-    "./tailwind.css": "./tokens/tailwind.css",
-    "./marks": "./brand/marks.ts",
-    "./projects": "./brand/projects.ts",
-    "./script": "./brand/script.ts",
-    "./assets/*": "./assets/*"
+    ".": "./brand/src/index.ts",
+    "./tokens": "./brand/tokens/tokens.json",
+    "./tokens.css": "./brand/tokens/tokens.css",
+    "./tailwind.css": "./brand/tokens/tailwind.css",
+    "./marks": "./brand/src/marks.ts",
+    "./projects": "./brand/src/projects.ts",
+    "./script": "./brand/src/script.ts",
+    "./assets/*": "./brand/assets/*"
   },
   "scripts": {
-    "build:brand": "bun run scripts/build-brand.ts",
-    "start": "bun run lab/src/server.ts",
+    "build:brand": "bun run brand/scripts/build-brand.ts",
+    "start": "bun run brand/lab/src/server.ts",
     "test": "bun test",
     "lint": "biome check .",
     "fmt": "biome format --write .",

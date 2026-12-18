@@ -1,8 +1,8 @@
 // Generates CSS tokens, Tailwind v4 @theme tokens, static mark/seal/script SVGs,
-// and synced Elyx token files from the single source of truth in tokens/tokens.json
-// and brand/*.ts.
+// and synced Elyx token files from the single source of truth in brand/tokens/tokens.json
+// and brand/src/*.ts.
 //
-// Usage: bun run scripts/build-brand.ts
+// Usage: bun run brand/scripts/build-brand.ts
 
 import { mkdir } from "node:fs/promises";
 import { join, resolve } from "node:path";
@@ -17,12 +17,12 @@ import {
   renderSealSvg,
   TEXTS,
   TOKENS,
-} from "../brand/index";
+} from "../src/index";
 
-const ROOT = resolve(import.meta.dir, "..");
+const BRAND_ROOT = resolve(import.meta.dir, "..");
 
 async function writeText(relPath: string, content: string): Promise<void> {
-  const full = join(ROOT, relPath);
+  const full = join(BRAND_ROOT, relPath);
   await mkdir(join(full, ".."), { recursive: true });
   await Bun.write(full, content);
 }

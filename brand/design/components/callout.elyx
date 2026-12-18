@@ -1,7 +1,7 @@
-use "assets/fonts/departure-mono-latin-400-normal.woff2"
-use "assets/fonts/instrument-sans-latin-400-normal.woff2"
+use "brand/assets/fonts/departure-mono-latin-400-normal.woff2"
+use "brand/assets/fonts/instrument-sans-latin-400-normal.woff2"
 
-import "design/tokens/colors.elyx" as colorTokens
+import "brand/design/tokens/colors.elyx" as colorTokens
 
 export callout = frame {
   doc: "Editorial callout box on warm paper-light with cobalt left bar.",

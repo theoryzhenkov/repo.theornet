@@ -1,7 +1,7 @@
 import { describe, expect, it } from "bun:test";
-import { parseRound, parseVotes, ValidationError } from "../lab/src/model";
-import { extractPalette } from "../lab/src/palette";
-import { summarise } from "../lab/src/report";
+import { parseRound, parseVotes, ValidationError } from "../brand/lab/src/model";
+import { extractPalette } from "../brand/lab/src/palette";
+import { summarise } from "../brand/lab/src/report";
 
 const round = parseRound({
   id: "round-01",

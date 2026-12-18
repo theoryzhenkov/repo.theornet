@@ -1,7 +1,7 @@
-use "assets/fonts/departure-mono-latin-400-normal.woff2"
+use "brand/assets/fonts/departure-mono-latin-400-normal.woff2"
 
-import "design/tokens/colors.elyx" as colorTokens
-import "assets/svg/seals/theor.svg" as theorSeal
+import "brand/design/tokens/colors.elyx" as colorTokens
+import "brand/assets/svg/seals/theor.svg" as theorSeal
 
 export head = frame {
   doc: "Shared top bar (.d-head): theor seal + pixel wordmark, nav links with cobalt active rule, and tactile toggle.",

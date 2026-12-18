@@ -1,32 +1,39 @@
 ---
+
 scope: L1
-summary: "theor.net visual guardrails, token/mark imports, editorial vs utility rules, and Elyx integration."
+summary: "theor.net visual guardrails, token/mark/script exports under repo.theornet/brand/, editorial vs utility rules, and Elyx integration."
 depends:
-  - playbook/docs/L0-brand
+
+- playbook/docs/L0-theornet@f29ab535e9c0
+
 ---
 
 # theor.net Brand Implementation Rules
 
-Concrete visual guardrails and package imports for implementing any `theor.net` site or app using `@theornet/brand`. Never hand-code tokens or hand-draw marks when canonical exports exist.
+Concrete visual guardrails and package exports for implementing any `theor.net` site or app using `@theornet/brand` (`theoryzhenkov/repo.theornet`, brand assets consolidated under `brand/`). Never hand-code tokens or hand-draw marks when canonical exports exist.
 
 ## 1. Visual Guardrails {#guardrails}
 
 - **Palette:** Warm paper ground (`#eee9dc` / `#fbf8f0`), dark ink (`#141414`), muted stone (`#6b675d`), cobalt signal (`#2438f5`), lime primary pressable key (`#c9f03a`), moss (`#2f6b2a`), deep forest (`#0f2416`), plus the target project's registered accent color.
-- **Typography:** **Departure Mono** uppercase (`-webkit-font-smoothing: none`) for display headings, nav, buttons, tags, and metadata. **Instrument Sans** for body copy and UI prose. Use bundled OFL fonts from `assets/fonts/` or `@fontsource/departure-mono`, `@fontsource/instrument-sans`, `@fontsource/redaction`.
-- **Contrast of forms:** Frameless organic imagery vs. sharp `0px`-radius tactile controls (`2px solid #141414` border + hard `3px`/`4px` offset `#141414` shadow). Never use soft blurred SaaS drop shadows or pill-rounded buttons.
+- **Typography:** **Departure Mono** uppercase (`-webkit-font-smoothing: none`) for display headings, nav, buttons, tags, and metadata. **Instrument Sans** for body copy and UI prose (`18px / 1.6` editorial, `15–16px` utility apps). Use bundled OFL fonts from `brand/assets/fonts/` or `@fontsource/departure-mono`, `@fontsource/instrument-sans`, `@fontsource/redaction`.
+- **Contrast of forms:** Frameless organic imagery vs. sharp `0px`-radius tactile controls (`2px solid #141414` border + hard `3px`/`4px` offset `#141414` shadow). Never use soft blurred SaaS drop shadows, glassmorphism, or pill-rounded buttons (`border-radius: 999px` is strictly reserved for circular seals and rail rings).
+- **Paper strips over imagery:** Wrap display headlines that cross artwork in inline `--paper` (`#eee9dc`) backing strips (`box-decoration-break: clone`) rather than putting a box behind the whole hero.
 - **Editorial vs. utility:**
-  - *Personal website (`home.theor.net`):* open paper stage, paper strips behind display headlines over imagery, organic dithered media / vine accents, Frames script section rules.
-  - *Utility apps (`schedule`, `posthaste`, `special`, `call`, etc.):* quiet paper/paper-light workspace, project seal + accent color, tactile `.key` / `.d-tag` controls, shared `.d-rail` footer.
+  - _Personal website (`home.theor.net`):_ open paper stage, paper strips behind display headlines, organic Bayer-dithered media / vine accents, Frames script section rules, `.d-head` + `.d-rail`.
+  - _Utility apps (`schedule`, `posthaste`, `special`, `call`, etc.):_ quiet paper / paper-light workspace, project seal + project accent color, tactile `.key` / `.d-tag` controls, shared `.d-rail` footer.
 
-## 2. Canonical Package Exports {#exports}
+## 2. Canonical Package & File Exports {#exports}
 
-- **Tokens:** Import from `tokens/tokens.json`, `tokens/tokens.css`, or `tokens/tailwind.css` (Tailwind v4 `@theme`).
-- **Marks & seals:** Pull from `assets/svg/seals/`, `assets/svg/seals-knockout/`, `assets/svg/marks/`, or `renderSealSvg()` / `renderMarkSvg()` from `@theornet/brand`.
-- **Frames Lojban script:** Use `renderScriptSvg()` / `writeScript()` from `@theornet/brand` and always pass real Lojban.
+Install in downstream Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.1.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
+
+- **Tokens:** `@theornet/brand/tokens.css` (`brand/tokens/tokens.css`), `@theornet/brand/tailwind.css` (`brand/tokens/tailwind.css`, Tailwind v4 `@theme`), or `@theornet/brand/tokens` (`brand/tokens/tokens.json`).
+- **Marks & seals:** Pre-rendered SVGs in `brand/assets/svg/seals/` (paper-cut, universal), `brand/assets/svg/seals-knockout/` (true `<mask>` punch-through for web), and `brand/assets/svg/marks/` (`currentColor`), or programmatic `renderSealSvg()` / `renderMarkSvg()` from `@theornet/brand`. Seal proportions are fixed at `ratio = 0.62`, `stroke = 1/12`, `knockout = 1.08`.
+- **Frames Lojban script:** Use `renderScriptSvg()` / `writeScript()` from `@theornet/brand` (or static phrases in `brand/assets/svg/script/`). Always pass valid Lojban; `theor`'s mark reads `vi` ("here").
+- **Visual references:** `brand/references/d-{home,article,family,kit,script}.png`.
 
 ## 3. Using Elyx with `@theornet/brand` {#elyx}
 
-Add `@theornet/brand` to `elyx.json` in downstream repos:
+`elyx.json` stays at the root of `repo.theornet` (exporting `brand/design/` and `brand/assets/`) so downstream repos can declare a Git dependency directly:
 
 ```json
 {
@@ -36,4 +43,4 @@ Add `@theornet/brand` to `elyx.json` in downstream repos:
 }
 ```
 
-Import `@brand/tokens/colors.elyx`, `@brand/tokens/lengths.elyx`, `@brand/components/{key,tag,callout,head,rail,window}.elyx`, and `@brand/seals/<project>.svg`. Keep procedural engines (marks math, Frames script, dither/vine canvas) in code rather than hand-drawing them in Elyx layers.
+Run `elyx deps fetch` and import `@brand/tokens/colors.elyx`, `@brand/tokens/lengths.elyx`, `@brand/components/{key,tag,callout,head,rail,window}.elyx`, and `@brand/seals/<project>.svg`. Keep procedural engines (marks geometry, Frames script, dither/vine canvas) in code rather than hand-drawing them in Elyx layers.

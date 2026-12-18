@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
-import type { Seg } from "../lab/sketches/d/lojban.js";
-import { syllables, TEXTS } from "../lab/sketches/d/lojban.js";
+import type { Seg } from "../brand/lab/sketches/d/lojban.js";
+import { syllables, TEXTS } from "../brand/lab/sketches/d/lojban.js";
 import {
   ALPHABETS,
   DOT_RADIUS,
@@ -15,8 +15,8 @@ import {
   VOICED,
   WEIGHT,
   write,
-} from "../lab/sketches/d/midline.js";
-import { PICKS } from "../lab/sketches/shared/picks.js";
+} from "../brand/lab/sketches/d/midline.js";
+import { PICKS } from "../brand/lab/sketches/shared/picks.js";
 
 type Pt = [number, number];
 const CONSONANTS = [..."bcdfgjklmnprstvxz'", ""];

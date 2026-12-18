@@ -1,8 +1,8 @@
-use "assets/fonts/departure-mono-latin-400-normal.woff2"
+use "brand/assets/fonts/departure-mono-latin-400-normal.woff2"
 
-import "design/tokens/colors.elyx" as colorTokens
-import "design/tokens/lengths.elyx" as lengthTokens
-import "assets/svg/seals/theor.svg" as theorSeal
+import "brand/design/tokens/colors.elyx" as colorTokens
+import "brand/design/tokens/lengths.elyx" as lengthTokens
+import "brand/assets/svg/seals/theor.svg" as theorSeal
 
 export tag = frame {
   doc: "Stuck-on label (.d-tag). Used for specimen annotations, project pills, and compact status labels.",

@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { syllables, TEXTS } from "../lab/sketches/d/lojban.js";
+import { syllables, TEXTS } from "../brand/lab/sketches/d/lojban.js";
 
 test("the page texts are Lojban the parser accepts", () => {
   for (const text of Object.values(TEXTS)) expect(syllables(text).length).toBeGreaterThan(0);

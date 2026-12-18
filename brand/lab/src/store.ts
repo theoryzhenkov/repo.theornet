@@ -17,7 +17,7 @@ import {
   type RoundVotes,
 } from "./model";
 
-export const DEFAULT_DATA_DIR = resolve(import.meta.dir, "../../../brand-research");
+export const DEFAULT_DATA_DIR = resolve(import.meta.dir, "../../../../brand-research");
 
 export class Store {
   constructor(readonly dataDir: string = process.env.BRAND_DATA ?? DEFAULT_DATA_DIR) {}

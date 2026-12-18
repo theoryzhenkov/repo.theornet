@@ -1,15 +1,6 @@
----
-
-scope: brand
-summary: "Canonical theor.net visual identity specification ('Overgrown signal' / Direction D)"
-modified: 2026-12-17
-reviewed: 2026-12-17
-dependents: []
----
-
 # theor.net Brand Language — Overgrown Signal
 
-> **For agents:** Read this file before designing or styling any theor.net website, app, or artefact. View the rendered sheets in [`docs/references/`](docs/references/) (`d-home.png`, `d-article.png`, `d-family.png`, `d-kit.png`, `d-script.png`) so you calibrate visually, not from hex codes alone.
+> **For agents:** Read this file before designing or styling any theor.net website, app, or artefact. View the rendered sheets in [`references/`](references/) (`d-home.png`, `d-article.png`, `d-family.png`, `d-kit.png`, `d-script.png`) so you calibrate visually, not from hex codes alone.
 
 ## 1. Core Aesthetic ("Overgrown Signal")
 
@@ -61,7 +52,7 @@ Bundled OFL `.woff2` files live in [`assets/fonts/`](assets/fonts/) (also availa
 
 ## 4. Project Registry & Pinned Marks
 
-All marks are drawn on the same **3×3 lattice** using straight bars, circular quarter arcs, and at most one dot. Every project's glyph is pinned by value in [`brand/marks.ts`](brand/marks.ts) and exported as static SVGs in [`assets/svg/marks/`](assets/svg/marks/) and [`assets/svg/seals/`](assets/svg/seals/).
+All marks are drawn on the same **3×3 lattice** using straight bars, circular quarter arcs, and at most one dot. Every project's glyph is pinned by value in [`src/marks.ts`](src/marks.ts) and exported as static SVGs in [`assets/svg/marks/`](assets/svg/marks/) and [`assets/svg/seals/`](assets/svg/seals/).
 
 | Project     | Host                  | Purpose                                 | Accent    | Code | Mark status              |
 | ----------- | --------------------- | --------------------------------------- | --------- | ---- | ------------------------ |
@@ -77,7 +68,7 @@ All marks are drawn on the same **3×3 lattice** using straight bars, circular q
 
 ### Seal Geometry Rules (Do Not Eyeball)
 
-Every seal obeys three exact proportions defined in [`brand/marks.ts`](brand/marks.ts) (`SEAL`):
+Every seal obeys three exact proportions defined in [`src/marks.ts`](src/marks.ts) (`SEAL`):
 
 - **`ratio = 0.62`**: The glyph's ink bounding box (dot included) is centered on the disc, and its outermost drawn edge reaches `62%` of the disc's radius.
 - **`stroke = 1/12`**: Base stroke width is `1/12` of disc diameter so seals stay legible down to `16px` favicons.
@@ -88,7 +79,7 @@ Every seal obeys three exact proportions defined in [`brand/marks.ts`](brand/mar
 
 ## 5. The Theor Script ("Frames")
 
-An original **Lojban abugida** on a shared horizontal midline (canonical set: **`frames`**, implemented in [`brand/script.ts`](brand/script.ts)):
+An original **Lojban abugida** on a shared horizontal midline (canonical set: **`frames`**, implemented in [`src/script.ts`](src/script.ts)):
 
 - Consonants sit **above** the midline; vowels sit **below**; the midline breaks at word spaces.
 - Voicing is marked by a single dot (`b/p`, `d/t`, `g/k`, `v/f`, `z/s`, `j/c`).
@@ -145,13 +136,13 @@ bun add github:theoryzhenkov/repo.theornet#v0.1.0
 ```
 
 - **Plain CSS:** `@import "@theornet/brand/tokens.css";`
-- **Tailwind v4 (e.g. `repo.theornet`):** `@import "@theornet/brand/tailwind.css";`
+- **Tailwind v4 (e.g. `repo.home.prj_theornet`):** `@import "@theornet/brand/tailwind.css";`
 - **TypeScript / JS:**
 
   ```ts
   import { PROJECTS, TOKENS, renderSealSvg, renderMarkSvg, renderScriptSvg } from "@theornet/brand";
   ```
-- **Static assets:** `assets/svg/seals/*.svg` (paper-cut, universal), `assets/svg/seals-knockout/*.svg` (true mask knockout for web), `assets/svg/marks/*.svg` (`currentColor`), `assets/fonts/*.woff2`.
+- **Static assets:** `brand/assets/svg/seals/*.svg` (paper-cut, universal), `brand/assets/svg/seals-knockout/*.svg` (true mask knockout for web), `brand/assets/svg/marks/*.svg` (`currentColor`), `brand/assets/fonts/*.woff2`.
 
 ### In Elyx (Design Prototyping & Visual Specs)
 

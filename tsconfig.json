@@ -15,5 +15,10 @@
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true
   },
-  "include": ["brand/**/*.ts", "scripts/**/*.ts", "lab/src/**/*.ts", "tests/**/*.ts"]
+  "include": [
+    "brand/src/**/*.ts",
+    "brand/scripts/**/*.ts",
+    "brand/lab/src/**/*.ts",
+    "tests/**/*.ts"
+  ]
 }

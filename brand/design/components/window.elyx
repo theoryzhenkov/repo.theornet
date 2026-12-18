@@ -1,11 +1,11 @@
-use "assets/fonts/departure-mono-latin-400-normal.woff2"
-use "assets/fonts/instrument-sans-latin-400-normal.woff2"
+use "brand/assets/fonts/departure-mono-latin-400-normal.woff2"
+use "brand/assets/fonts/instrument-sans-latin-400-normal.woff2"
 
-import "design/tokens/colors.elyx" as colorTokens
-import "design/tokens/lengths.elyx" as lengthTokens
-import "design/components/key.elyx" as keys
-import "design/components/tag.elyx" as tags
-import "assets/svg/seals/schedule.svg" as scheduleSeal
+import "brand/design/tokens/colors.elyx" as colorTokens
+import "brand/design/tokens/lengths.elyx" as lengthTokens
+import "brand/design/components/key.elyx" as keys
+import "brand/design/components/tag.elyx" as tags
+import "brand/assets/svg/seals/schedule.svg" as scheduleSeal
 
 export productWindow = frame {
   doc: "Utility app chrome template: quiet warm paper canvas, 2px ink frame, top title bar with project seal, and tactile controls.",

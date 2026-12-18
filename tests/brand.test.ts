@@ -18,7 +18,7 @@ import {
   syllables,
   TEXTS,
   TOKENS,
-} from "../brand/index";
+} from "../brand/src/index";
 
 const ROOT = resolve(import.meta.dir, "..");
 
@@ -74,29 +74,36 @@ describe("@theornet/brand core", () => {
     expect(renderScriptSvg("vi", { size: 32 })).toContain("<circle");
   });
 
-  test("generated tokens, SVGs, fonts, and Elyx files exist on disk", () => {
+  test("generated tokens, SVGs, fonts, Elyx files, and Playbook bundle exist on disk", () => {
     const requiredFiles = [
-      "BRAND.md",
       "elyx.json",
-      "tokens/tokens.json",
-      "tokens/tokens.css",
-      "tokens/tailwind.css",
-      "design/tokens/colors.elyx",
-      "design/tokens/lengths.elyx",
-      "design/components/key.elyx",
-      "design/components/tag.elyx",
-      "design/components/callout.elyx",
-      "design/components/head.elyx",
-      "design/components/rail.elyx",
-      "design/components/window.elyx",
-      "playbook/skills/theor-brand/SKILL.md",
-      "assets/fonts/departure-mono-latin-400-normal.woff2",
-      "assets/fonts/instrument-sans-latin-400-normal.woff2",
-      "assets/fonts/redaction-latin-400-normal.woff2",
-      ...PROJECT_IDS.map((id) => `assets/svg/marks/${id}.svg`),
-      ...PROJECT_IDS.map((id) => `assets/svg/seals/${id}.svg`),
-      ...PROJECT_IDS.map((id) => `assets/svg/seals-knockout/${id}.svg`),
-      ...Object.keys(TEXTS).map((key) => `assets/svg/script/${key}.svg`),
+      "playbook/manifest.toml",
+      "playbook/docs/L0-theornet.md",
+      "playbook/docs/L1-brand.md",
+      "brand/BRAND.md",
+      "brand/tokens/tokens.json",
+      "brand/tokens/tokens.css",
+      "brand/tokens/tailwind.css",
+      "brand/design/tokens/colors.elyx",
+      "brand/design/tokens/lengths.elyx",
+      "brand/design/components/key.elyx",
+      "brand/design/components/tag.elyx",
+      "brand/design/components/callout.elyx",
+      "brand/design/components/head.elyx",
+      "brand/design/components/rail.elyx",
+      "brand/design/components/window.elyx",
+      "brand/assets/fonts/departure-mono-latin-400-normal.woff2",
+      "brand/assets/fonts/instrument-sans-latin-400-normal.woff2",
+      "brand/assets/fonts/redaction-latin-400-normal.woff2",
+      "brand/references/d-home.png",
+      "brand/references/d-article.png",
+      "brand/references/d-family.png",
+      "brand/references/d-kit.png",
+      "brand/references/d-script.png",
+      ...PROJECT_IDS.map((id) => `brand/assets/svg/marks/${id}.svg`),
+      ...PROJECT_IDS.map((id) => `brand/assets/svg/seals/${id}.svg`),
+      ...PROJECT_IDS.map((id) => `brand/assets/svg/seals-knockout/${id}.svg`),
+      ...Object.keys(TEXTS).map((key) => `brand/assets/svg/script/${key}.svg`),
     ];
     for (const rel of requiredFiles) {
       expect(existsSync(resolve(ROOT, rel))).toBe(true);

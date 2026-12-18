@@ -16,8 +16,8 @@ export interface RoundPayload {
   refs: Array<Reference & { meta: CaptureMeta | null }>;
 }
 
-const REPO_ROOT = resolve(import.meta.dir, "../..");
-const SKETCH_ASSETS = resolve(REPO_ROOT, "lab/sketches");
+const REPO_ROOT = resolve(import.meta.dir, "../../..");
+const SKETCH_ASSETS = resolve(REPO_ROOT, "brand/lab/sketches");
 const FONT_PACKAGES = resolve(REPO_ROOT, "node_modules/@fontsource");
 
 /** Percent-decodes a URL path, or returns null when the encoding is malformed. */

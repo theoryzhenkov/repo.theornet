@@ -1,10 +1,10 @@
 schema = 1
 id = "theornet"
-description = "theor.net visual identity ('Overgrown signal') and Elyx design guidelines"
+description = "theor.net ecosystem map, project registry, and 'Overgrown signal' visual identity"
 
 [[triggers]]
-doc = "L0-brand"
-when = "Building, redesigning, or styling theor.net or any theor.net project/app (home, schedule, posthaste, special, call, cue, graph, blank)"
+doc = "L0-theornet"
+when = "Orienting in theor.net projects/repos (home, schedule, posthaste, special, call, cue, graph, blank) or starting design/brand work on any theor.net surface"
 
 [[triggers]]
 doc = "L1-brand"

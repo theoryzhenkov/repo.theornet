@@ -2,10 +2,11 @@
 
 ## Project
 
-Canonical visual identity for **theor.net** (`@theornet/brand`, Direction D — "Overgrown signal"), plus the brand exploration lab in `lab/`.
+Umbrella repository for **theor.net** (`@theornet/brand`), with the canonical visual identity (**Direction D — Overgrown signal**) and exploration lab consolidated under `brand/`, root `elyx.json` exports, and Playbook docs under `playbook/`.
 
-- **If you are consuming this brand in another project:** read `BRAND.md`, inspect `docs/references/*.png`, and import from `@theornet/brand`, `tokens/`, `assets/svg/`, or `elyx.json` (`@brand/...`). Do not read `lab/` unless explicitly researching past exploration rounds.
-- **If you are maintaining this repo:** edit `tokens/tokens.json` and `brand/*.ts`, then run `just build` so generated CSS, Tailwind, Elyx tokens, and static SVGs stay in sync. External voting data/rounds live outside Git in `../brand-research/`.
+- **If you are consuming this brand in another project:** read `brand/BRAND.md`, inspect `brand/references/*.png`, and import from `@theornet/brand`, `brand/tokens/`, `brand/assets/svg/`, or `elyx.json` (`@brand/...`). Do not read `brand/lab/` unless explicitly researching past exploration rounds.
+- **If you are maintaining this repo:** edit `brand/tokens/tokens.json` and `brand/src/*.ts`, then run `just build` so generated CSS, Tailwind, Elyx tokens, and static SVGs stay in sync. External voting data/rounds live outside Git in `../brand-research/`.
+- **If you edit `playbook/docs/`:** keep SPECial v0.2 `@seen` hashes current (`special review`) and verify with `special check` and `playbook validate playbook`.
 
 ## Conventions
 
@@ -18,10 +19,11 @@ Canonical visual identity for **theor.net** (`@theornet/brand`, Direction D — 
 ## Bun / TypeScript
 
 - Runtime and package manager: `bun`. Never use `npm`, `yarn`, or `pnpm`.
-- Canonical library: `brand/`. Generator: `scripts/build-brand.ts`. Lab tooling: `lab/`. Tests: `tests/`.
+- Canonical library: `brand/src/`. Generator: `brand/scripts/build-brand.ts`. Lab tooling: `brand/lab/`. Tests: `tests/`.
 - TypeScript strict mode (`noUncheckedIndexedAccess`, `verbatimModuleSyntax`). Avoid `any`.
 - Lint + format: Biome (`just lint`, `just fmt`).
 - Type-check: TypeScript (`just typecheck`).
 - Test: Bun's test runner (`just test`).
 - Elyx check: `just elyx-check` (`elyx diagnostics`).
+- Playbook check: `just playbook-check` (`playbook validate playbook`).
 - Run all code checks: `just check`.
