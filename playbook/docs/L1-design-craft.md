@@ -4,8 +4,8 @@ scope: L1
 summary: "Design craft for theor.net agents: how common AI UI habits contradict theor.net principles, concrete alternatives across surfaces, and a visual inspection loop grounded in judgment rather than quotas."
 depends:
 
-- playbook/docs/L0-theornet@f56be673875e
-- playbook/docs/L1-design-principles@db793ceae958
+- playbook/docs/L0-theornet@d6da6e9fa76f
+- playbook/docs/L1-design-principles@f527744c7881
 
 ---
 
@@ -26,7 +26,13 @@ Before writing layout code, spend thirty seconds articulating a brief intent for
 
 ## 2. How Common AI Patterns Contradict Our Principles {#ai-failure-modes}
 
-Coding agents usually produce lifeless interfaces even when handed exact brand tokens because they default to familiar Tailwind and SaaS habits. Watch for these recurring contradictions between default AI output and theor.net's principles.
+Coding agents usually produce lifeless or impractical interfaces even when handed exact brand tokens because they default to familiar Tailwind habits or copy one reference sheet verbatim. Watch for these recurring contradictions between default AI output and theor.net's principles.
+
+### Costume branding (cloning a website kit onto an app) vs. translating principles to the medium
+
+When handed a shared brand repo that includes a web specimen kit ("Overgrown Signal"), agents often treat it as a mandatory costume — stamping beige `#eee9dc` paper, chunky `2px`/`4px` hard-shadow lime buttons, uppercase pixel monospace email subjects, decorative Lojban runes inside user content, and a permanent `.d-rail` website footer bar onto a daily-driver desktop app. That contradicts **Calm Surface**, **Shared Vibe, Independent Products**, and **Purpose First**.
+
+Shared principles should produce siblings made by the same craftsperson, not different tools wearing the same website skin. On a daily-driver app (email, code, notes, scheduling workbench), optimize for multi-hour visual comfort, real light and dark modes, crisp legible typography for user data, and ergonomic low-fatigue controls. Let the project establish its own distinct identity while carrying the theor.net vibe through honest materiality, sharp hierarchy, restrained colour, canonical seals, and subtle moments of craft where they never get in the user's way.
 
 ### Decorative containers vs. earned boundaries
 

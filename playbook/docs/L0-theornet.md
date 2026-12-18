@@ -1,12 +1,14 @@
 ---
 
 scope: L0
-summary: "theor.net ecosystem map, project registry, and entry point to theor.net design principles, design craft, and the @theornet/brand baseline kit."
+summary: "theor.net ecosystem map, project registry, and entry point to shared high-level design patterns and the @theornet/brand asset kit."
 ---
 
 # theor.net Ecosystem & Design Entry Point
 
-`theoryzhenkov/repo.theornet` is the umbrella repository for **theor.net**. It holds the design philosophy (`playbook/docs/L1-design-principles.md`), design craft and visual critique guidance (`playbook/docs/L1-design-craft.md`), the canonical baseline visual kit (**"Overgrown signal"**, `@theornet/brand`) under [`brand/`](/Users/theor/local/theornet/prj.theornet/repo.theornet/brand), the root [`elyx.json`](/Users/theor/local/theornet/prj.theornet/repo.theornet/elyx.json) library export, and Playbook docs for all theor.net sites and apps.
+`theoryzhenkov/repo.theornet` is the umbrella repository for **theor.net**. It holds the shared high-level design patterns (`playbook/docs/L1-design-principles.md`, `L1-design-craft.md`, `L1-references.md`), canonical identity primitives and the opt-in **"Overgrown Signal"** pattern kit (`@theornet/brand`) under [`brand/`](/Users/theor/local/theornet/prj.theornet/repo.theornet/brand), and the root [`elyx.json`](/Users/theor/local/theornet/prj.theornet/repo.theornet/elyx.json) library export.
+
+Per-project UI and layout decisions do not live here — each project owns its concrete visual decisions in its own repository (and exports them via its own Playbook manifest when reusable). This bundle defines the shared vibe, taste, craft standards, and identity primitives so theor.net projects feel related without letting house style interfere with any project's purpose.
 
 - **Local checkout:** `/Users/theor/local/theornet/prj.theornet/repo.theornet`
 - **GitHub:** `theoryzhenkov/repo.theornet` (package `@theornet/brand`)
@@ -14,7 +16,7 @@ summary: "theor.net ecosystem map, project registry, and entry point to theor.ne
 
 ## Ecosystem & Project Registry {#projects}
 
-Every theor.net surface shares the first-principles design values in `L1-design-principles.md`, the 3x3 lattice mark grammar, and a shared family anchor (`.d-rail` or common banner/footnote). `home.theor.net` combines these aesthetics as a coherent collage; each product picks a focused expression suited to its job, differentiated by its pinned mark and accent colour:
+Every theor.net project carries a pinned 3x3 lattice mark and registered accent colour from `@theornet/brand`, while choosing the visual form that best fits its own medium and job:
 
 | Project     | Host                  | Repo (local / GitHub)    | Purpose                                                     | Accent    | Code |
 | ----------- | --------------------- | ------------------------ | ----------------------------------------------------------- | --------- | ---- |
@@ -28,13 +30,11 @@ Every theor.net surface shares the first-principles design values in `L1-design-
 | `graph`     | `graph.theor.net`     | —                        | Map of the site's pages                                     | `#0d7d78` | `GR` |
 | `blank`     | `blank.theor.net`     | `blank`                  | Calmer browsing extension                                   | `#8c877b` | `BL` |
 
-## Required Startup Routine {#startup}
+## Startup Routine {#startup}
 
-Before designing, building, or styling any theor.net website, utility app, or Elyx screen:
+Before designing or styling a theor.net website, app, or artefact:
 
-1. Read [`L1-design-principles.md`](L1-design-principles.md) and [`L1-references.md`](L1-references.md) first for the design philosophy, anti-patterns, and extendable reference library.
-2. Read [`L1-design-craft.md`](L1-design-craft.md) for principle-driven design judgment, how common AI UI habits contradict our principles, and the visual screenshot-critique loop.
-3. Read [`L1-brand.md`](L1-brand.md) for the concrete `@theornet/brand` baseline kit ("Overgrown signal"), canonical tokens, 3x3 lattice marks/seals, Frames Lojban script API, and Elyx integration.
-4. Read `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/BRAND.md` and inspect at least two rendered reference sheets in `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/references/`:
-   - Editorial / personal site (`home`): `d-home.png`, `d-article.png`, `d-script.png`
-   - Utility apps / chrome / rail (`schedule`, `posthaste`, `special`, etc.): `d-family.png`, `d-kit.png`
+1. Read [`L1-design-principles.md`](L1-design-principles.md) and [`L1-references.md`](L1-references.md) to align on the shared vibe, anti-patterns, and visual references (plus local moodboards under `brand-research/moodboards/`).
+2. Read [`L1-design-craft.md`](L1-design-craft.md) for principle-driven design judgment, common AI failure modes, and the visual render-and-inspect loop.
+3. Check the target project's own docs or Playbook bundle for project-specific UI decisions.
+4. Read [`L1-brand.md`](L1-brand.md) (and `brand/BRAND.md`) when pulling shared primitives (canonical 3x3 seals, Frames script, fonts, Elyx) or selectively adopting patterns from the opt-in "Overgrown Signal" kit. Treat `brand/references/d-*.png` as one web-direction specimen, not a mandatory template for every product.

@@ -4,8 +4,8 @@ scope: L1
 summary: "Extendable annotated index of positive design references and rejected controls for theor.net, plus paths to local visual archives."
 depends:
 
-- playbook/docs/L0-theornet@f56be673875e
-- playbook/docs/L1-design-principles@db793ceae958
+- playbook/docs/L0-theornet@d6da6e9fa76f
+- playbook/docs/L1-design-principles@f527744c7881
 
 ---
 

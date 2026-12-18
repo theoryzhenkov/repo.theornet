@@ -1,30 +1,30 @@
-# theor.net Brand Language — Overgrown Signal
+# theor.net Shared Brand Primitives & Opt-In Kit ("Overgrown Signal")
 
-> **For agents:** Read [`../playbook/docs/L1-design-principles.md`](../playbook/docs/L1-design-principles.md) first for the universal theor.net design philosophy, then use this document as the concrete specification for the **Overgrown Signal** baseline visual kit (`@theornet/brand`). View the rendered sheets in [`references/`](references/) (`d-home.png`, `d-article.png`, `d-family.png`, `d-kit.png`, `d-script.png`) so you calibrate visually, not from hex codes alone.
+> **For agents:** Read [`../playbook/docs/L1-design-principles.md`](../playbook/docs/L1-design-principles.md) first for the shared theor.net design patterns. This document specifies (a) the **shared identity primitives** (3x3 lattice marks/seals, Frames Lojban script engine, bundled fonts) and (b) the **opt-in "Overgrown Signal" web pattern kit** (`tokens/`, `design/`, and early web specimens in `references/d-*.png`). Per-project UI decisions belong in each project's own repository — do **not** copy this web kit wholesale onto a daily-driver app where it interferes with ergonomics or the product's own identity.
 
 ## 0. First Principles (Summary)
 
-The visual kit below is one concrete expression of theor.net's underlying design principles (full guide in `playbook/docs/L1-design-principles.md`):
+The "Overgrown Signal" kit below is one opt-in visual expression of theor.net's shared design patterns (full guide in `playbook/docs/L1-design-principles.md`):
 
-- **Calm surface, simulation leaking through:** Warmth, empty space, restrained copy, and high readability first (Gwern, Asterisk, Low-Tech Solar), with computational texture leaking through via ordered dithering, pixel grain, crisp hover micro-interactions, or live algorithmic state (Marathon, Obra Dinn, Queen's Domain, Animal Well).
+- **Calm surface, simulation leaking through:** Warmth, task-appropriate breathing room, restrained copy, and high readability first (Gwern, Asterisk, Low-Tech Solar), with computational texture leaking through where it fits (Marathon, Obra Dinn, Queen's Domain, Animal Well).
 - **Technology embedded in nature:** Structured geometry in productive dissonance with chaotic, evolutionary, living forms (inconvergent, Lenia, growth algorithms, pixel vines). Reject neat geometric symmetry (Girih, Emma Kunz, Haeckel) and cartoonish illustration.
-- **Mystery through math, logic, and ciphers:** Grounded in _Anathem_-style rigour, formal notation, and real hidden keys (the Frames Lojban abugida and deterministic 3x3 lattice marks) — never unscientific mysticism or medieval manuscript tropes.
-- **Graphic realism, tactile physicality, and mixed media:** Bold symbols, owned colours, dramatic scale contrast, and pressable hardware controls (Marathon, Teenage Engineering, Byrne's Euclid, Antikythera).
-- **Interactive depth and secret backrooms:** Live algorithmic art, 2.5D layering/parallax, and hidden meta-layers (`ertdfgcvb` / `play.core`), always keeping a calm, legible primary path.
-- **Hub collage vs. focused product:** `home.theor.net` blends these aesthetics as a coherent collage; each product picks one unified facet suited to its job and audience while preserving the invariants (3x3 lattice seal + owned project colour, shared family anchor/rail, and real craft over generic SaaS gloss).
+- **Mystery through math, logic, and ciphers:** Grounded in _Anathem_-style rigour, formal notation, and real hidden keys (deterministic 3x3 lattice marks, plus the optional Frames Lojban abugida where decorative mystery fits) — never unscientific mysticism or medieval manuscript tropes.
+- **Graphic realism, tactile physicality, and mixed media:** Bold symbols, owned colours, clear scale contrast, and honest mechanical responsiveness calibrated to the medium (Marathon, Teenage Engineering, Byrne's Euclid, Antikythera).
+- **Interactive depth and secret backrooms:** Live algorithmic art, subtle layering, and hidden meta-layers (`ertdfgcvb` / `play.core`), always keeping a calm, legible primary path.
+- **Shared vibe, independent products:** Each project builds the visual identity that best serves its purpose, carrying canonical 3x3 seals/accent colours and a quiet family link suited to its medium rather than copying one website's CSS onto every app.
 
 ---
 
-## 1. Baseline Kit Aesthetic ("Overgrown Signal")
+## 1. Opt-In Web Kit Aesthetic ("Overgrown Signal")
 
-The baseline kit pairs **warm archival paper** with **crisp digital signal** (cobalt, pixel monospace, sharp-cornered tactile objects) and **unframed organic growth** (Bayer-dithered lichen/moss, pixel vines, subtle parallax).
+The Overgrown Signal web kit pairs **warm archival paper** with **crisp digital signal** (cobalt, pixel monospace, sharp-cornered tactile web controls) and **unframed organic growth** (Bayer-dithered lichen/moss, pixel vines, subtle parallax).
 
-Four rules define the baseline kit:
+Four patterns define this kit when a web surface chooses to adopt it:
 
-1. **Unframed imagery, sharp-framed controls.** Organic artwork, photographs, dithered masses, and script sit directly on the paper with _no_ boxes or rounded cards around them. By contrast, interactive controls (`.key`, `.d-tag`, toggles, app windows) look like physical pressable objects: sharp `0px` corners, `2px solid #141414` borders, and hard `3px`/`4px` solid ink offset shadows.
-2. **Paper strips behind display text over art.** When a headline crosses imagery, wrap inline spans in `--paper` (`#eee9dc`) padding (`box-decoration-break: clone`) rather than putting a heavy card behind the whole hero.
-3. **One dominant signal per surface.** The page ground is always warm paper (`#eee9dc` / `#fbf8f0`) and ink (`#141414`). Use **cobalt** (`#2438f5`) for links, active navigation rules, selections, and `theor`'s own mark; **lime** (`#c9f03a`) for primary tactile pressable actions (`.key`); and each project's own accent color for its seal and active rail ring.
-4. **Shared anchor across everything.** Every theor.net website and product carries the **shared rail** (`.d-rail`) linking the family together: unlit project seals at `50%` opacity, the current project at `100%` opacity with a circular ring.
+1. **Unframed imagery, sharp-framed web controls.** Organic artwork, photographs, dithered masses, and script sit directly on the paper with _no_ boxes or rounded cards around them. Interactive web controls (`.key`, `.d-tag`, toggles) use sharp `0px` corners, `2px solid #141414` borders, and hard `3px`/`4px` solid ink offset shadows.
+2. **Paper strips behind display text over art.** When a display headline crosses imagery, wrap inline spans in `--paper` (`#eee9dc`) padding (`box-decoration-break: clone`) rather than putting a heavy card behind the whole hero.
+3. **One dominant signal per surface.** On Overgrown Signal pages, ground is warm paper (`#eee9dc` / `#fbf8f0`) and ink (`#141414`), with **cobalt** (`#2438f5`) for primary links/selection, **lime** (`#c9f03a`) for sparse primary pressable actions (`.key`), and the project's accent colour for its seal and active indicator.
+4. **Optional web family rail (`.d-rail`).** Websites can include the shared footer rail linking the theor.net family together (unlit project seals at `50%` opacity, active project at `100%` with a circular ring). Desktop and utility apps should keep family attribution quietly in About / Settings rather than permanently occupying app chrome.
 
 ---
 
@@ -116,27 +116,23 @@ An original **Lojban abugida** on a shared horizontal midline (canonical set: **
 
 ---
 
-## 7. Site vs. Utility App Adaptation
+## 7. Where Per-Project Decisions Live
 
-Not every surface should look like the home page hero. Match the intensity to the job:
+This document deliberately avoids prescribing concrete layouts for individual projects. Each project (`home`, `posthaste`, `schedule`, `special`, etc.) owns its own UI architecture, palette (including light and dark modes), typography hierarchy, and control ergonomics in its own repository and Playbook manifest.
 
-| Dimension         | Editorial / Personal Site (`home.theor.net`)                                                              | Utility Apps (`schedule`, `posthaste`, `special`, `call`)                                                 |
-| ----------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Ground**        | Warm `--paper` (`#eee9dc`) with open breathing room                                                       | Quiet `--paper` + `--paper-light` (`#fbf8f0`) panels                                                      |
-| **Organic media** | Featured: Bayer-dithered masses, growing pixel vine, subtle scroll/pointer parallax, unframed photography | Restrained or absent: keep focus on content and workflows; optional small specimen detail on empty states |
-| **Frames script** | Hero texture, article section rules, colophon                                                             | Optional subtle footer/colophon mark only                                                                 |
-| **Accent color**  | Cobalt + lime `.key` + moss/amber organic details                                                         | Project's own accent color (for seal, active states, focus) + lime `.key` reserved for primary CTA        |
-| **Shared chrome** | `.d-head` + `.d-rail`                                                                                     | Compact app header with project seal + `.d-rail` footer                                                   |
+Use this kit selectively:
+
+- **Always use canonically:** the 3x3 lattice marks/seals (`assets/svg/` or `@theornet/brand`), valid Lojban whenever rendering Frames script, and honest craft over generic SaaS gloss.
+- **Opt-in (borrow only what fits the medium):** the Overgrown Signal paper palette, `.key` / `.d-tag` hard-shadow controls, Departure Mono display chrome, `.d-rail` website footer, and the early web specimen sheets in `references/d-*.png`.
 
 ---
 
-## 8. Anti-Patterns (Never Do This)
+## 8. Guardrails
 
-- **No generic SaaS gloss:** no soft blurred drop shadows (`box-shadow: 0 10px 30px rgba(...)`), no glassmorphism, no purple-blue gradients, no pill-shaped rounded buttons (`border-radius: 999px` is strictly reserved for circular seals and rail rings).
-- **No boxed imagery:** never wrap organic art or specimen media in grey rounded cards with borders.
-- **No Inter / generic sans headings:** headings, nav, buttons, and metadata belong in **Departure Mono** uppercase; body copy belongs in **Instrument Sans**.
 - **No hand-traced marks:** never approximate a project's mark or seal by hand in SVG or CSS — always use `assets/svg/` or `@theornet/brand` (`renderMarkSvg`, `renderSealSvg`).
-- **No fake gibberish in Frames script:** only pass valid Lojban strings through `renderScriptSvg` / `writeScript`.
+- **No fake gibberish in Frames script:** only pass valid Lojban strings through `renderScriptSvg` / `writeScript`, and never place decorative script inside working app chrome or user content.
+- **No generic SaaS gloss:** avoid soft blurred SaaS drop shadows, glassmorphism, stock purple-blue gradients, and undifferentiated boilerplate layouts.
+- **No costume branding:** do not force Overgrown Signal's beige paper, heavy `2px`/`4px` offset shadows, uppercase pixel monospace subjects, or `.d-rail` website footers onto daily-driver apps where they hurt ergonomics or erase the product's own identity.
 
 ---
 

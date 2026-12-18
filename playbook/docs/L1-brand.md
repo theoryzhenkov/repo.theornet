@@ -1,36 +1,36 @@
 ---
 
 scope: L1
-summary: "Concrete @theornet/brand baseline kit ('Overgrown signal'): tokens, typography, tactile controls, 3x3 lattice seals, Frames Lojban script, and Elyx exports."
+summary: "Shared @theornet/brand primitives (3x3 lattice seals, Frames Lojban script, bundled fonts, Elyx exports) and the opt-in 'Overgrown Signal' pattern kit."
 depends:
 
-- playbook/docs/L0-theornet@f56be673875e
-- playbook/docs/L1-design-principles@db793ceae958
+- playbook/docs/L0-theornet@d6da6e9fa76f
+- playbook/docs/L1-design-principles@f527744c7881
 
 ---
 
-# theor.net Baseline Kit & Brand Exports
+# theor.net Shared Brand Primitives & Opt-In Kit
 
-Concrete assets, tokens, and package exports for implementing theor.net surfaces with `@theornet/brand` (`theoryzhenkov/repo.theornet`, consolidated under `brand/`). Read `L1-design-principles.md` first: the "Overgrown signal" palette and CSS grammar below are the **baseline visual kit** (primarily tuned for `home.theor.net` and default utility chrome). Individual products may adapt palette weight, media, and density to fit their job while keeping the shared invariants (canonical seals/marks, real Lojban in Frames, family rail/anchor, and no generic SaaS gloss).
+Canonical package exports (`@theornet/brand` from `theoryzhenkov/repo.theornet`, under `brand/`) for shared identity primitives and the opt-in **"Overgrown Signal"** visual kit. Read `L1-design-principles.md` first: never hand-draw canonical seals or fake Lojban, but treat the Overgrown Signal colours, fonts, and CSS controls below as an **opt-in shared kit**, not a mandatory skin. Per-project UI decisions belong in each project's own repo.
 
-## 1. Baseline Visual Kit ("Overgrown Signal") {#kit}
+## 1. Shared Identity Primitives (Use Across Projects) {#primitives}
 
-- **Palette:** Warm paper ground (`#eee9dc` / `#fbf8f0`), dark ink (`#141414`), muted stone (`#6b675d`), cobalt signal (`#2438f5`), lime primary pressable key (`#c9f03a`), moss (`#2f6b2a`), deep forest (`#0f2416`), plus the target project's registered accent colour.
-- **Typography:** Departure Mono uppercase (`-webkit-font-smoothing: none`) for display headings, nav, buttons, tags, and metadata. Instrument Sans for body copy and UI prose (`18px / 1.6` editorial, `15-16px` utility apps). Redaction and Literata are bundled for optional literary contrast. Load bundled OFL fonts from `brand/assets/fonts/` or `@fontsource/departure-mono`, `@fontsource/instrument-sans`, `@fontsource/redaction`.
-- **Contrast of forms:** Frameless organic or dithered imagery directly on the ground, paired with sharp `0px`-radius tactile controls (`2px solid #141414` border + hard `3px`/`4px` offset `#141414` shadow that depresses on press). Reserve `border-radius: 999px` strictly for circular seals and rail rings.
-- **Paper strips over imagery:** When display headlines cross artwork on editorial pages, wrap inline spans in `--paper` (`#eee9dc`) backing strips (`box-decoration-break: clone`) instead of putting a card behind the hero.
-- **Surface calibration:**
-  - _Hub collage (`home.theor.net`):_ open paper stage, paper strips behind display headlines, Bayer-dithered organic media, live generative/vine accents, Frames script rules, `.d-head` + `.d-rail`.
-  - _Focused products (`schedule`, `posthaste`, `special`, `call`, etc.):_ quiet workspace anchored by the project's seal and accent colour, tactile `.key` / `.d-tag` controls, shared `.d-rail` or family footnote, and selective simulation/graphic-realism detail without cluttering workflows.
+Install in Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.2.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
 
-## 2. Canonical Package & File Exports {#exports}
+- **3x3 lattice marks & seals:** Pre-rendered SVGs in `brand/assets/svg/seals/` (paper-cut, universal), `brand/assets/svg/seals-knockout/` (true `<mask>` punch-through for web), and `brand/assets/svg/marks/` (`currentColor`), or programmatic `renderSealSvg()` / `renderMarkSvg()` from `@theornet/brand`. Seal proportions are fixed at `ratio = 0.62`, `stroke = 1/12`, `knockout = 1.08`. Never approximate a seal by hand.
+- **Project registry (`PROJECTS`):** Canonical project codes, hosts, and registered accent colours exported from `@theornet/brand/projects`.
+- **Frames Lojban script (optional motif):** `renderScriptSvg()` / `writeScript()` from `@theornet/brand` (plus static phrases in `brand/assets/svg/script/`). Always pass real, valid Lojban (`theor`'s mark reads `vi`, "here"). Use selectively where decorative mystery belongs (editorial accents, banners, About/colophon) — omit it from working app chrome and user content.
+- **Bundled OFL fonts:** `Departure Mono`, `Instrument Sans`, and `Redaction` in `brand/assets/fonts/` (also on npm as `@fontsource/*`). Projects are free to choose other typefaces when they better serve the product's reading or density needs.
 
-Never hand-draw marks or hand-code token values when canonical exports exist. Install in downstream Bun/TS repos via `bun add github:theoryzhenkov/repo.theornet#v0.2.0` (or read directly from `/Users/theor/local/theornet/prj.theornet/repo.theornet/brand/`):
+## 2. Opt-In Pattern Kit: "Overgrown Signal" {#kit}
 
-- **Tokens:** `@theornet/brand/tokens.css` (`brand/tokens/tokens.css`), `@theornet/brand/tailwind.css` (`brand/tokens/tailwind.css`, Tailwind v4 `@theme`), or `@theornet/brand/tokens` (`brand/tokens/tokens.json`).
-- **Marks & seals:** Pre-rendered SVGs in `brand/assets/svg/seals/` (paper-cut, universal), `brand/assets/svg/seals-knockout/` (true `<mask>` punch-through for web), and `brand/assets/svg/marks/` (`currentColor`), or programmatic `renderSealSvg()` / `renderMarkSvg()` from `@theornet/brand`. Seal proportions are fixed at `ratio = 0.62`, `stroke = 1/12`, `knockout = 1.08`.
-- **Frames Lojban script:** Use `renderScriptSvg()` / `writeScript()` from `@theornet/brand` (or static phrases in `brand/assets/svg/script/`). Always pass real, valid Lojban; `theor`'s mark reads `vi` ("here").
-- **Visual references:** `brand/references/d-{home,article,family,kit,script}.png`.
+An available visual kit built during our initial web explorations (tokens in `@theornet/brand/tokens.css`, `@theornet/brand/tailwind.css`, and `@theornet/brand/tokens`). Adopt it wholly, borrow individual pieces, or design an independent palette and control grammar suited to your project's purpose:
+
+- **Palette tokens:** Warm paper ground (`#eee9dc` / `#fbf8f0`), dark ink (`#141414`), muted stone (`#6b675d`), cobalt signal (`#2438f5`), lime primary pressable key (`#c9f03a`), moss (`#2f6b2a`), deep forest (`#0f2416`), plus project accents.
+- **Typography pattern:** Departure Mono uppercase (`-webkit-font-smoothing: none`) for display chrome, nav, tags, and metadata paired with Instrument Sans for body prose. Avoid setting dense user data (like email subjects, lists, or spreadsheets) in uppercase pixel monospace.
+- **Tactile web control pattern:** Frameless organic or dithered media paired with sharp `0px`-radius pressable objects (`2px solid #141414` border + `3px`/`4px` hard offset shadow that depresses on press), plus inline `--paper` backing strips (`box-decoration-break: clone`) for headlines over imagery. Note: heavy offset-shadow buttons work well for sparse web CTAs, not crowded desktop toolbars.
+- **Web family rail (`.d-rail`):** Optional shared footer strip linking theor.net websites together. On desktop or utility apps, keep family attribution in About / Settings instead of permanently occupying workspace chrome.
+- **Specimen sheets:** `brand/references/d-{home,article,family,kit,script}.png` show early **web-direction explorations** of this kit. Treat them as concrete specimens of one aesthetic expression, not universal templates for desktop apps or other products.
 
 ## 3. Using Elyx with `@theornet/brand` {#elyx}
 
@@ -44,4 +44,4 @@ Never hand-draw marks or hand-code token values when canonical exports exist. In
 }
 ```
 
-Run `elyx deps fetch` and import `@brand/tokens/colors.elyx`, `@brand/tokens/lengths.elyx`, `@brand/components/{key,tag,callout,head,rail,window}.elyx`, and `@brand/seals/<project>.svg`. Keep procedural engines (marks geometry, Frames script, dither/vine/generative canvases) in code rather than hand-drawing them in Elyx layers.
+Run `elyx deps fetch` and import `@brand/seals/<project>.svg`, `@brand/marks/<project>.svg`, or opt-in Overgrown Signal tokens/components (`@brand/tokens/colors.elyx`, `@brand/tokens/lengths.elyx`, `@brand/components/{key,tag,callout,head,rail,window}.elyx`). Keep procedural engines (marks geometry, Frames script, dither/generative canvases) in code rather than hand-drawing them in Elyx layers.
