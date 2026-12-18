@@ -11,9 +11,9 @@ depends:
 
 # theor.net Design Reference Index
 
-Visual calibration library for `L1-design-principles.md`. On local machines, captured screenshots for these references live under `/Users/theor/local/theornet/prj.theornet/brand-research/media/` (and `moodboards/` once compiled), alongside our own original rendered sheets in `repo.theornet/brand/references/`.
+Visual calibration library for `L1-design-principles.md`. On local machines, open the 3 compiled visual moodboards under `/Users/theor/local/theornet/prj.theornet/brand-research/moodboards/` (`01-mood-and-graphic-realism.png`, `02-simulation-generative-and-dither.png`, `03-rejected-controls.png`), raw captures under `brand-research/media/`, and our own rendered sheets in `repo.theornet/brand/references/`.
 
-**How to add a new website or reference:** append one bullet under Positive References or Rejected Controls using the format `- [Name](url) (_area_) — Borrow: ... | Leave: ...`, then run `nix develop -c special check` and push `main` to sync Playbook.
+**How to add a new website or reference:** append one bullet under Positive References or Rejected Controls using `- [Name](url) (_area_) — Borrow: ... | Leave: ...`, then run `nix develop -c special check` and push `main` to sync Playbook. To update the local moodboards, add a tile in `brand-research/moodboards/manifest.json` and run `nix develop -c bun run ../brand-research/moodboards/build.ts` from `repo.theornet`.
 
 ## Positive References (Borrow From) {#positive}
 
