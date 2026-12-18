@@ -6,8 +6,9 @@
 // Usage:
 //   bun run brand/scripts/render-vote-board.ts <round.json> <output.html>
 
-import { readFile, writeFile } from "node:fs/promises";
-import { dirname, extname, isAbsolute, resolve } from "node:path";
+import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { dirname, extname, isAbsolute, join, resolve } from "node:path";
 
 interface RoundRef {
   id: string;
@@ -54,10 +55,51 @@ function safeJson(value: unknown): string {
     .replaceAll("\u2029", "\\u2029");
 }
 
+const MAX_IMAGE_DIM = 1400;
+
 async function toDataUrl(rawPath: string, baseDir: string): Promise<string> {
   const abs = isAbsolute(rawPath) ? rawPath : resolve(baseDir, rawPath);
+  const ext = extname(abs).toLowerCase();
+
+  // Downscale large raster screenshots into crisp JPEGs (macOS sips) so 15+ card
+  // boards stay ~1–2 MB instead of 7–15 MB of uncompressed PNG base64.
+  if (ext !== ".svg" && ext !== ".gif" && process.platform === "darwin") {
+    const tmpDir = await mkdtemp(join(tmpdir(), "vote-board-"));
+    const outFile = join(tmpDir, "opt.jpg");
+    try {
+      const proc = Bun.spawn(
+        [
+          "sips",
+          "-Z",
+          String(MAX_IMAGE_DIM),
+          "-s",
+          "format",
+          "jpeg",
+          "-s",
+          "formatOptions",
+          "82",
+          abs,
+          "--out",
+          outFile,
+        ],
+        { stdout: "ignore", stderr: "ignore" },
+      );
+      if ((await proc.exited) === 0) {
+        const compressed = await readFile(outFile);
+        const raw = await readFile(abs);
+        if (compressed.length > 0 && compressed.length < raw.length) {
+          return `data:image/jpeg;base64,${compressed.toString("base64")}`;
+        }
+      }
+    } catch {
+      // Fall back to original bytes below if sips is unavailable.
+    } finally {
+      await rm(tmpDir, { recursive: true, force: true });
+    }
+  }
+
   const bytes = await readFile(abs);
-  const mime = MIME_BY_EXT[extname(abs).toLowerCase()] ?? "application/octet-stream";
+  const mime = MIME_BY_EXT[ext] ?? "application/octet-stream";
   return `data:${mime};base64,${bytes.toString("base64")}`;
 }
 
