@@ -7,7 +7,6 @@ result
 
 # secrets
 .env
-.envrc
 .age-key
 
 # dependencies

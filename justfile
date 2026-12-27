@@ -1,11 +1,11 @@
-mod template
-
 default:
     @just --list
 
-# Project setup (run inside the flake devShell). `copier copy` has already wired direnv.
+# Create .env and approve .envrc, after cloning
 setup:
-    ./setup.sh
+    [ -f .env ] || cp .env.example .env
+    direnv allow .
+    direnv exec . bun install
 
 # Install/sync dependencies into node_modules
 sync:

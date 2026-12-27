@@ -45,7 +45,5 @@ just report round-19
 After cloning:
 
 ```sh
-just bootstrap   # create .env and approve .envrc
-nix develop      # or let direnv activate it
-just setup       # generate age key, init jj
+just setup   # create .env, approve .envrc and install dependencies
 ```
