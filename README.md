@@ -1,5 +1,4 @@
 ---
-
 scope: root
 summary: "theor.net umbrella repo: 'Overgrown signal' brand system under brand/, root Elyx library, and Playbook docs."
 ---
@@ -22,7 +21,7 @@ Start with **[brand/BRAND.md](brand/BRAND.md)** for the complete design specific
 | `brand/references/`           | Rendered Direction D reference sheets (`d-home`, `d-article`, `d-family`, `d-kit`, `d-script`)                                                |
 | `brand/scripts/`              | Brand artifact generator (`build-brand.ts`)                                                                                                   |
 | `brand/lab/`                  | Brand exploration dashboard, sketch renderer, and capture pipeline (reads external rounds from `../brand-research/`)                          |
-| `playbook/`                   | Playbook producer bundle (`id = "theornet"`): `manifest.toml` and SPECial v0.2 docs (`L0-theornet.md`, `L1-brand.md`)                         |
+| `playbook/`                   | Playbook producer bundle (`id = "theornet"`): `manifest.toml` and SPECial v0.3 docs (`L0-theornet.md`, `L1-brand.md`)                         |
 
 ## Quick Commands
 

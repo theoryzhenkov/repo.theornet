@@ -1,5 +1,4 @@
 ---
-
 scope: L0
 summary: "theor.net ecosystem map, project registry, and entry point to shared high-level design patterns and the @theornet/brand asset kit."
 ---

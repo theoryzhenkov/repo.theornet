@@ -6,7 +6,7 @@ Umbrella repository for **theor.net** (`@theornet/brand`), with the canonical vi
 
 - **If you are consuming this brand in another project:** read `brand/BRAND.md`, inspect `brand/references/*.png`, and import from `@theornet/brand`, `brand/tokens/`, `brand/assets/svg/`, or `elyx.json` (`@brand/...`). Do not read `brand/lab/` unless explicitly researching past exploration rounds.
 - **If you are maintaining this repo:** edit `brand/tokens/tokens.json` and `brand/src/*.ts`, then run `just build` so generated CSS, Tailwind, Elyx tokens, and static SVGs stay in sync. External voting data/rounds live outside Git in `../brand-research/`.
-- **If you edit `playbook/docs/`:** keep SPECial v0.2 `@seen` hashes current (`special review`) and verify with `special check` and `playbook validate playbook`.
+- **If you edit `playbook/docs/`:** keep SPECial v0.3 `depends` hashes current (`special review`) and verify with `special check` and `playbook validate playbook`.
 
 ## Conventions
 
@@ -14,7 +14,7 @@ Umbrella repository for **theor.net** (`@theornet/brand`), with the canonical vi
 - Use `just` for task running. See `just --list` for available commands.
 - Tools come from the families in `flake.nix`, which `theoryzhenkov/repo.nix_project` defines.
 - Never commit `.env`.
-- Documentation follows the [SPECial v0.2](https://theoryzhenkov.github.io/SPECial/) standard. See `special.conf.toml` and use the `special` CLI (provided by the flake devShell).
+- Documentation follows the [SPECial v0.3](https://theoryzhenkov.github.io/SPECial/) standard. See `special.conf.toml` and use the `special` CLI (provided by the flake devShell).
 
 ## Bun / TypeScript
 
