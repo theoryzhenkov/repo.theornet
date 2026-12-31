@@ -36,12 +36,6 @@ a {
   text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
 }
-/* The leak, in type: links fall apart a little under the cursor. */
-.prose a:hover,
-.entry-title:hover,
-.who a:hover {
-  font-family: "Redaction 35", serif;
-}
 
 /* degrading tails */
 .dg1 {
@@ -259,6 +253,12 @@ main h1 {
 }
 .elsewhere dd a {
   color: var(--ink);
+}
+/* The leak, in type: links fall apart a little under the cursor. */
+.prose a:hover,
+.entry-title:hover,
+.who a:hover {
+  font-family: "Redaction 35", serif;
 }
 
 /* identity pieces */

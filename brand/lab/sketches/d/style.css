@@ -145,10 +145,6 @@ figure {
   text-decoration: none;
   border-bottom: 2px solid transparent;
 }
-.d-nav a:hover,
-.d-nav a[aria-current] {
-  border-bottom-color: var(--cobalt);
-}
 .d-switch {
   display: flex;
   align-items: center;
@@ -207,10 +203,6 @@ figure {
 }
 .d-rail-family a {
   padding: 5px;
-}
-/* Unlit seals sit back; the current one is in its own colour, ringed. */
-.d-rail-family a:not([aria-current]) {
-  opacity: 0.5;
 }
 .d-rail-family a[aria-current] .d-glyph {
   border-radius: 50%;
@@ -275,15 +267,6 @@ figure {
   line-height: 1.14;
   text-transform: uppercase;
   -webkit-font-smoothing: none;
-}
-/* Titles sit on strips of paper, so they stay readable over the imagery. */
-.d-hello h1 span,
-.a-head h1 span,
-.win-dither h2 span {
-  padding: 0.02em 0.2em;
-  background: var(--paper);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
 }
 .d-lede {
   max-width: 28em;
@@ -530,6 +513,14 @@ figure {
 .a-toc a {
   color: var(--muted);
   text-decoration: none;
+}
+/* Unlit seals sit back; the current one is in its own colour, ringed. */
+.d-rail-family a:not([aria-current]) {
+  opacity: 0.5;
+}
+.d-nav a:hover,
+.d-nav a[aria-current] {
+  border-bottom-color: var(--cobalt);
 }
 .a-toc a:hover {
   color: var(--cobalt);
@@ -1327,6 +1318,15 @@ figure {
 .post-who span {
   color: #8a8d93;
 }
+/* Titles sit on strips of paper, so they stay readable over the imagery. */
+.d-hello h1 span,
+.a-head h1 span,
+.win-dither h2 span {
+  padding: 0.02em 0.2em;
+  background: var(--paper);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
 .ph-av {
   display: grid;
   place-items: center;
@@ -1796,9 +1796,6 @@ figure {
   left: 22px;
   bottom: 28px;
 }
-.kit-bc-back .meta + .meta {
-  bottom: 12px;
-}
 .kit-bc-front {
   display: grid;
   place-items: center;
@@ -1926,6 +1923,9 @@ figure {
   width: 90px;
   align-self: center;
   color: var(--muted);
+}
+.kit-bc-back .meta + .meta {
+  bottom: 12px;
 }
 .lj-strip figure {
   display: grid;

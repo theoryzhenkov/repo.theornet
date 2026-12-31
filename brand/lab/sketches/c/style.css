@@ -295,6 +295,9 @@ main h1 {
   font-weight: 400;
   line-height: 1;
 }
+.banner-text span {
+  padding: 0.9cqw 1.8cqw;
+}
 .home h2 span {
   display: inline-block;
   font-family: var(--pixel);
@@ -391,8 +394,9 @@ main h1 {
   .site-nav a {
     padding: 8px 10px;
   }
-  .home > section {
-    grid-column: 1 / -1 !important;
+  /* .home twice, to outrank the column rules such as .home > .intro. */
+  .home.home > section {
+    grid-column: 1 / -1;
   }
   .writing .entries {
     grid-template-columns: minmax(0, 1fr);
@@ -409,9 +413,6 @@ main h1 {
 .banner-text {
   gap: 0;
   padding: 0;
-}
-.banner-text span {
-  padding: 0.9cqw 1.8cqw;
 }
 .b-name {
   background: var(--lime);

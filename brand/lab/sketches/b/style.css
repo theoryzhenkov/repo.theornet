@@ -190,15 +190,6 @@ main h1 {
   border-bottom: 1px solid var(--line);
   padding-bottom: 10px;
 }
-.home h2 span {
-  display: inline-block;
-  font-family: "Departure Mono", monospace;
-  font-size: 11px;
-  background: var(--deep);
-  color: var(--lime);
-  padding: 5px 9px;
-  -webkit-font-smoothing: none;
-}
 .entry {
   padding: 13px 0 14px;
   border-bottom: 1px solid var(--line);
@@ -259,6 +250,15 @@ main h1 {
   background: var(--paper);
   color: var(--ink);
   padding: 0.5cqw 1.4cqw;
+}
+.home h2 span {
+  display: inline-block;
+  font-family: "Departure Mono", monospace;
+  font-size: 11px;
+  background: var(--deep);
+  color: var(--lime);
+  padding: 5px 9px;
+  -webkit-font-smoothing: none;
 }
 .banner-text .meta {
   color: var(--leaf);

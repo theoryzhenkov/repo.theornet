@@ -288,6 +288,11 @@ main {
   cursor: pointer;
 }
 
+.aspect {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .score:hover,
 .aspect:hover {
   border-color: #999;
@@ -316,11 +321,6 @@ main {
 
 .score-2.active {
   background: #24693b;
-}
-
-.aspect {
-  font-size: 0.85rem;
-  color: var(--muted);
 }
 
 .aspect.like {
