@@ -2,7 +2,7 @@
 scope: L1
 summary: "Universal first-principles design patterns for theor.net: mood, simulation leaks, organic generative chaos, math-grounded ciphers, graphic realism, interactive depth, and shared vibe without interfering with product purpose."
 depends:
-  - playbook/docs/L0-theornet@98000d7889d7
+  - playbook/docs/L0-theornet@e960319f414a
 ---
 
 # theor.net Design Principles
@@ -69,4 +69,4 @@ Reject these patterns across every theor.net project:
 
 ## 8. Visual & Web References {#references}
 
-Concrete positive inspirations and rejected controls live in the extendable index at [`L1-references.md`](L1-references.md) (with live URLs and borrow/leave notes), alongside local captured screenshots under `/Users/theor/local/area.theornet/prj.theornet/brand-research/moodboards/`. Append newly discovered websites to `L1-references.md` so this principles doc stays focused.
+Concrete positive inspirations and rejected controls live in the extendable index at [`L1-references.md`](L1-references.md) (with live URLs and borrow/leave notes), alongside local captured screenshots under `/Users/theor/local/area.apps/prj.theornet/brand-research/moodboards/`. Append newly discovered websites to `L1-references.md` so this principles doc stays focused.
