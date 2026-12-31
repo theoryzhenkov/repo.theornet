@@ -2,8 +2,8 @@
 scope: L1
 summary: "Structured human-in-the-loop design exploration loop for new products and redesigns: domain reference voting boards before prototyping, divergent specimens, and freezing winners into project Playbook docs."
 depends:
-  - playbook/docs/L0-theornet@c8570ab2ae6c
-  - playbook/docs/L1-design-principles@f527744c7881
+  - playbook/docs/L0-theornet@98000d7889d7
+  - playbook/docs/L1-design-principles@94a1c5f03c88
   - playbook/docs/L1-design-craft@3a7b6e984b03
 ---
 
@@ -34,7 +34,7 @@ Calibrate taste on real, high-craft existing work in **that specific medium** be
 A ready-to-use single-file board compiler is bundled in `repo.theornet`:
 
 ```bash
-bun run /Users/theor/local/theornet/prj.theornet/repo.theornet/brand/scripts/render-vote-board.ts round-01.json round-01-board.html
+bun run /Users/theor/local/area.theornet/prj.theornet/repo.theornet/brand/scripts/render-vote-board.ts round-01.json round-01-board.html
 ```
 
 Input JSON format (`round-01.json`):

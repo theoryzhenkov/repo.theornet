@@ -5,11 +5,11 @@ summary: "theor.net ecosystem map, project registry, and entry point to shared h
 
 # theor.net Ecosystem & Design Entry Point
 
-`theoryzhenkov/repo.theornet` is the umbrella repository for **theor.net**. It holds the shared high-level design patterns (`playbook/docs/L1-design-principles.md`, `L1-design-craft.md`, `L1-references.md`), canonical identity primitives and the opt-in **"Overgrown Signal"** pattern kit (`@theornet/brand`) under [`brand/`](/Users/theor/local/theornet/prj.theornet/repo.theornet/brand), and the root [`elyx.json`](/Users/theor/local/theornet/prj.theornet/repo.theornet/elyx.json) library export.
+`theoryzhenkov/repo.theornet` is the umbrella repository for **theor.net**. It holds the shared high-level design patterns (`playbook/docs/L1-design-principles.md`, `L1-design-craft.md`, `L1-references.md`), canonical identity primitives and the opt-in **"Overgrown Signal"** pattern kit (`@theornet/brand`) under [`brand/`](/Users/theor/local/area.theornet/prj.theornet/repo.theornet/brand), and the root [`elyx.json`](/Users/theor/local/area.theornet/prj.theornet/repo.theornet/elyx.json) library export.
 
 Per-project UI and layout decisions do not live here — each project owns its concrete visual decisions in its own repository (and exports them via its own Playbook manifest when reusable). This bundle defines the shared vibe, taste, craft standards, and identity primitives so theor.net projects feel related without letting house style interfere with any project's purpose.
 
-- **Local checkout:** `/Users/theor/local/theornet/prj.theornet/repo.theornet`
+- **Local checkout:** `/Users/theor/local/area.theornet/prj.theornet/repo.theornet`
 - **GitHub:** `theoryzhenkov/repo.theornet` (package `@theornet/brand`)
 - **Brand root:** `repo.theornet/brand/` (`BRAND.md`, `src/`, `tokens/`, `assets/`, `design/`, `references/`, `scripts/`, `lab/`)
 
