@@ -1,6 +1,6 @@
 {
   "files": {
-    "includes": ["**", "!brand/assets/svg/**"]
+    "includes": ["**", "!**/*.md", "!brand/assets/svg"]
   },
   "formatter": {
     "enabled": true,
